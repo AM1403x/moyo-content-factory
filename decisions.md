@@ -83,6 +83,9 @@ Backed by `research/brief.md` (facts) and `research/architecture-review.md` (cri
 ### D-024 — No AI disclosure on social (goal is reach, not monetization)
 **Decided:** 2026-06-15 (Anish). **Why:** this project optimizes for **reach**, not monetization — so demonetization/compliance concerns do not apply, and the burned-in "AI-generated visuals" text just hurts the look. **What:** `natural_v1` / `natural_short` are rendered without the label (CTA kept). The platform AI toggle is reach-neutral (platforms state it isn't a ranking signal), so it's left to discretion, not required. `compose.py --disclosure` is retained as an option if ever needed.
 
+### D-025 — AI-woman UGC test = tasteful contemplative human-presence A/B challenger (not glamour); judged on saves
+**Decided:** 2026-06-15 (Anish delegated "whatever you think is right"). **Why:** research (`research/ugc-hyperreal-brief.md`, run `w4ik2fvva`) found hyper-real AI-woman UGC wins views but loses conversion/retention AND risks brand taint for a devotional artist (trips D-011 sacred veto). The only defensible test is a **quiet contemplative presence** (`input/persona_a.png`), emotion/lyric-led — never glamour-bait. **What:** `clips/presence_v1.mp4` (8s) — persona still (FLUX) → Seedance i2v (breath → eyes open to light) → `compose_bgvideo` (song + captions + FILMIFY + CTA). **Budget discipline:** spent ~$3 of the +$10; **~$9 deliberately held** — validate on **saves + Canvas continued-listening vs the natural/abstract control** before scaling (do NOT spray budget on a cautioned lane). **Kill criteria:** views-not-saves. Scale/boost only a proven converter; route any boosted commercial AI-persona use through the D-017 legal gate.
+
 ---
 
 ## Open questions (resolve as we go)
