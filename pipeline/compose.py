@@ -69,10 +69,40 @@ def compose(audio, image, start, end, ass_path, viz, out, grade=None, viz_color=
     return out
 
 
+VIDEO_OUT = ",format=yuv420p[v]"
+
+
+def filtergraph_bgvideo(ass_path, clip_len, grade):
+    fonts = f":fontsdir={FONTS}" if os.path.isdir(FONTS) else ""
+    g = grade or DEFAULT_GRADE
+    return ("[0:v]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,"
+            f"setsar=1,fps=30,{g},ass={ass_path}{fonts}{VIDEO_OUT}")
+
+
+def compose_bgvideo(bg_video, audio, start, end, ass_path, out, grade=None):
+    """Composite the song audio + karaoke captions over GENERATED footage (model-agnostic).
+
+    The background video is looped/trimmed to the clip length and its own audio is discarded —
+    we always use the master. This is the integration seam for D-021: whatever model (or hand-made
+    web-UI clip) produces the footage, this turns it into a finished, on-spec, captioned clip.
+    """
+    clip_len = round(float(end) - float(start), 2)
+    cmd = [FF, "-y", "-stream_loop", "-1", "-i", bg_video, "-ss", str(start), "-i", audio,
+           "-filter_complex", filtergraph_bgvideo(ass_path, clip_len, grade),
+           "-map", "[v]", "-map", "1:a", "-t", f"{clip_len:.2f}",
+           "-af", "loudnorm=I=-14:TP=-1.0:LRA=11",
+           "-r", "30", "-c:v", "libx264", "-preset", "medium", "-crf", "19",
+           "-pix_fmt", "yuv420p", "-profile:v", "high", "-level", "4.2", "-g", "60",
+           "-color_range", "tv", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", out]
+    check(cmd)
+    return out
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--audio", required=True)
-    ap.add_argument("--image", required=True)
+    ap.add_argument("--image")
+    ap.add_argument("--bg-video", help="generated footage to composite over (overrides --image/--viz)")
     ap.add_argument("--start", required=True)
     ap.add_argument("--end", required=True)
     ap.add_argument("--ass", required=True)
@@ -81,5 +111,8 @@ if __name__ == "__main__":
     ap.add_argument("--viz-color")
     ap.add_argument("--out", required=True)
     a = ap.parse_args()
-    compose(a.audio, a.image, a.start, a.end, a.ass, a.viz, a.out, a.grade, a.viz_color)
+    if a.bg_video:
+        compose_bgvideo(a.bg_video, a.audio, a.start, a.end, a.ass, a.out, a.grade)
+    else:
+        compose(a.audio, a.image, a.start, a.end, a.ass, a.viz, a.out, a.grade, a.viz_color)
     print("rendered ->", a.out)

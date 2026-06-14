@@ -71,6 +71,9 @@ Backed by `research/brief.md` (facts) and `research/architecture-review.md` (cri
 ### D-020 — No official lyrics for *Free the Entangle*; corrected large-v3 transcript is the working source
 **Decided:** 2026-06-14 (Anish — Kavin won't provide lyrics for now). **What:** The **human-corrected Whisper `large-v3` transcript** is the canonical lyric source for this track, not a placeholder for official lyrics. **Implication:** the human caption-review gate (D-012) is now the only accuracy backstop — there is no ground-truth fallback — so on-screen lyric text must get Anish's eyes before any lyric clip publishes. **Confidence heuristic:** where `medium` and `large-v3` agree = high confidence; divergences get flagged in `input/lyrics-review.md`. **Optional refinement:** a themed `initial_prompt` pass (seeding the song's spiritual vocabulary) if shaky lines remain after large-v3.
 
+### D-021 — Pivot the visual layer from audiogram to AI-generated video
+**Decided:** 2026-06-14 (Anish). **Why:** cover + audiogram visualizers don't convert — 2026 rewards raw/human/real footage that makes a viewer *feel* something and click to listen. **What:** the visual bed becomes **model-generated video**, produced in **two directions and A/B-tested** (UGC-authentic + cinematic-spiritual), winner chosen by the analytics loop. The existing engine (loudnorm, moments, karaoke captions, encode, batch/manifest) is **retained as the compositing layer** — generated footage replaces the cover background (`compose.compose_bgvideo`). **Access:** recommend the best model + easiest single-key path (likely fal.ai/Replicate); Anish creates the account + key. Audiogram/cover layout demoted to fallback. **Supersedes D-019's** "defer generative motion." Model + content recipe + integration grounded by run `wuyeepib4`.
+
 ---
 
 ## Open questions (resolve as we go)
