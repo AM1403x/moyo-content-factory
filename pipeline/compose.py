@@ -1,68 +1,70 @@
 """Stage 6 — composite a single 9:16 clip: visual bed + burned-in animated captions.
 
-Layout (v1): a blurred + darkened cover fills the frame (clean canvas, hides the cover's
-baked-in title), with the sharp cover floated in the upper-middle. Then a visual bed and the
-burned-in captions.
+Layout: a blurred cover fills the frame (clean canvas, hides the baked-in title), the sharp cover
+floats upper-middle, a per-clip colour GRADE unifies the look, then a visual bed + burned captions.
 
 Visual beds:
   cqt / waves / freqs  -> audiogram strip below the cover (the free music-account differentiator)
   kenburns             -> the floated cover slowly zooms (no audiogram); lyric-focus
 
+A `grade` (ffmpeg colour filter) + `viz_color` give each clip in a batch a distinct identity so
+6 clips don't read as 6 copies of one cover.
+
 Output: 1080x1920 H.264 yuv420p(limited) High@4.2 +faststart, AAC 192k — safe for IG/TikTok/Shorts/X.
 
-Usage: python3 compose.py --audio M --image cover.jpg --start S --end E --ass A.ass --viz cqt --out clip.mp4
+Usage: python3 compose.py --audio M --image cover.jpg --start S --end E --ass A.ass --viz cqt \
+         [--grade "eq=..."] [--viz-color 0xRRGGBB] --out clip.mp4
 """
 import argparse, os
 from ffx import FF, check
 
 FONTS = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "assets", "fonts")
-
-# blurred, darkened cover as the full-frame canvas (shared by all beds)
-BG = ("[bgsrc]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,"
-      "setsar=1,boxblur=20:1,eq=brightness=-0.24:saturation=1.10[bg];")
 OUT = ",scale=1080:1920:in_range=full:out_range=tv,format=yuv420p[v]"
+DEFAULT_GRADE = "eq=brightness=-0.22:saturation=1.10"
+VIZ_DEFAULT = {"cqt": "0x8AE7FF", "waves": "0x8AE7FF", "freqs": "0xFF7AD9"}
 
 
-def filtergraph(viz, ass_path, clip_len):
+def filtergraph(viz, ass_path, clip_len, grade, viz_color):
     fonts = f":fontsdir={FONTS}" if os.path.isdir(FONTS) else ""
     burn = f"ass={ass_path}{fonts}"
+    g = grade or DEFAULT_GRADE
+    bgb = ("[bgsrc]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,"
+           "setsar=1,boxblur=20:1[bgb];")
     if viz in ("cqt", "waves", "freqs"):
+        col = viz_color or VIZ_DEFAULT[viz]
         bed = {
             "cqt":   "showcqt=s=1080x300:count=2:bar_g=2,format=rgba",
-            "waves": "showwaves=s=1080x260:mode=cline:colors=0x8AE7FF,format=rgba",
-            "freqs": "showfreqs=s=1080x280:mode=bar:ascale=log:colors=0xFF7AD9,format=rgba",
+            "waves": f"showwaves=s=1080x260:mode=cline:colors={col},format=rgba",
+            "freqs": f"showfreqs=s=1080x280:mode=bar:ascale=log:colors={col},format=rgba",
         }[viz]
         return (
-            "[1:v]split=2[bgsrc][cardsrc];" + BG +
+            "[1:v]split=2[bgsrc][cardsrc];" + bgb +
             "[cardsrc]scale=900:-1,setsar=1[card];"
-            "[bg][card]overlay=(W-w)/2:250[base];"
+            "[bgb][card]overlay=(W-w)/2:250[comp];"
+            f"[comp]{g}[base];"
             f"[0:a]{bed}[viz];"
             "[base][viz]overlay=(W-w)/2:1180:shortest=1[bgv];"
             f"[bgv]{burn}{OUT}"
         )
     frames = max(1, int(round(clip_len * 30)))
     return (
-        "[1:v]split=2[bgsrc][cardsrc];" + BG +
+        "[1:v]split=2[bgsrc][cardsrc];" + bgb +
         f"[cardsrc]scale=1000:-1,zoompan=z='min(zoom+0.0006,1.14)':d={frames}:s=920x920:fps=30,setsar=1[card];"
-        "[bg][card]overlay=(W-w)/2:250[base];"
+        "[bgb][card]overlay=(W-w)/2:250[comp];"
+        f"[comp]{g}[base];"
         f"[base]{burn}{OUT}"
     )
 
 
-def compose(audio, image, start, end, ass_path, viz, out):
+def compose(audio, image, start, end, ass_path, viz, out, grade=None, viz_color=None):
     clip_len = round(float(end) - float(start), 2)
-    cmd = [
-        FF, "-y",
-        "-ss", str(start), "-i", audio,
-        "-loop", "1", "-i", image,
-        "-filter_complex", filtergraph(viz, ass_path, clip_len),
-        "-map", "[v]", "-map", "0:a",
-        "-t", f"{clip_len:.2f}",
-        "-af", "loudnorm=I=-14:TP=-1.0:LRA=11",
-        "-r", "30", "-c:v", "libx264", "-preset", "medium", "-crf", "19",
-        "-pix_fmt", "yuv420p", "-profile:v", "high", "-level", "4.2", "-g", "60",
-        "-color_range", "tv", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", out,
-    ]
+    cmd = [FF, "-y", "-ss", str(start), "-i", audio, "-loop", "1", "-i", image,
+           "-filter_complex", filtergraph(viz, ass_path, clip_len, grade, viz_color),
+           "-map", "[v]", "-map", "0:a", "-t", f"{clip_len:.2f}",
+           "-af", "loudnorm=I=-14:TP=-1.0:LRA=11",
+           "-r", "30", "-c:v", "libx264", "-preset", "medium", "-crf", "19",
+           "-pix_fmt", "yuv420p", "-profile:v", "high", "-level", "4.2", "-g", "60",
+           "-color_range", "tv", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", out]
     check(cmd)
     return out
 
@@ -75,7 +77,9 @@ if __name__ == "__main__":
     ap.add_argument("--end", required=True)
     ap.add_argument("--ass", required=True)
     ap.add_argument("--viz", default="cqt", choices=["cqt", "waves", "freqs", "kenburns"])
+    ap.add_argument("--grade")
+    ap.add_argument("--viz-color")
     ap.add_argument("--out", required=True)
     a = ap.parse_args()
-    compose(a.audio, a.image, a.start, a.end, a.ass, a.viz, a.out)
+    compose(a.audio, a.image, a.start, a.end, a.ass, a.viz, a.out, a.grade, a.viz_color)
     print("rendered ->", a.out)
