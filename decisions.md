@@ -77,6 +77,9 @@ Backed by `research/brief.md` (facts) and `research/architecture-review.md` (cri
 ### D-022 — Abstract/stylized lane via fal.ai (Kling O1 + Wan 2.5); fresh key art
 **Decided:** 2026-06-14 (Anish, after run `wuyeepib4`). **Why:** evidence shows realistic/UGC AI video *under-converts* (uncanny valley + authenticity penalty + Spotify's retention weighting); abstract/stylized motion (key art coming alive) dodges both traps, fits the devotional brand, and is ~7× cheaper. **What:** generate via **fal.ai** (single `FAL_KEY`; Replicate fallback) — **Kling O1** hero shots + **Wan 2.5** filler, **silent** video (real master overlaid). Animate from a **freshly generated high-res key frame** (the 640px cover is too small). v1 = 4 hero loops → one ~24s `bg.mp4` + a **Spotify Canvas** loop → many free posts via `compose_bgvideo`. **Budget:** per-clip generation cap **$1.50**. **Disclose** AI visuals (audio is the real track). **Success metric = saves / repeat-listen / Canvas continued-listening, NOT views.** Stage: `pipeline/ai_bg.py`; basis: `research/video-gen-brief.md`.
 
+### D-023 — Natural is the v1 hero; film finish + AI-disclosure + CTA are standard
+**Decided:** 2026-06-15 (Anish: "Let's go"). **Why:** the natural/organic Seedance lane (feather / misty trail / candle / grass — no synthetic humans) best satisfied "very natural, less-AI"; the abstract cut stays available to A/B later. **What:** v1 hero = `natural_v1.mp4` (~18s) + `natural_short.mp4` (~9s) + `canvas_natural.mp4` (6s Spotify Canvas), all composited from one ~$4.30 hero footage (`bg_natural.mp4`) reused for free via `compose_bgvideo`. **Standard finish:** gentle handheld drift + light film grain + vignette (de-AIs the look), a persistent "AI-generated visuals" label (top-right), and an end-card CTA. Output bitrate-capped (~9 MB / 18s). **Spend ≈ $7.7 / $10.** **Success metric = saves + Spotify Canvas continued-listening, not views.**
+
 ---
 
 ## Open questions (resolve as we go)

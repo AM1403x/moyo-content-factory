@@ -70,28 +70,43 @@ def compose(audio, image, start, end, ass_path, viz, out, grade=None, viz_color=
 
 
 VIDEO_OUT = ",format=yuv420p[v]"
+# "shot on something real" finish: gentle handheld drift + film grain + vignette — kills the AI sheen
+FILMIFY = ("crop=iw*0.965:ih*0.965:'(iw-ow)/2+5*sin(2*PI*t/3)':'(ih-oh)/2+4*cos(2*PI*t/2.6)',"
+           "scale=1080:1920,vignette=PI/5,noise=alls=4:allf=t,eq=contrast=1.03")
 
 
-def filtergraph_bgvideo(ass_path, clip_len, grade):
+def filtergraph_bgvideo(ass_path, clip_len, grade, film=True, cta=None, disclosure=False):
     fonts = f":fontsdir={FONTS}" if os.path.isdir(FONTS) else ""
     g = grade or DEFAULT_GRADE
+    fx = f",{FILMIFY}" if film else ""
+    fontf = os.path.join(FONTS, "Arial.ttf")
+    extras = ""
+    if disclosure:  # required AI label, top-right, clear of bottom captions + IG UI
+        extras += (f",drawtext=fontfile='{fontf}':text='AI-generated visuals':fontsize=30:"
+                   "fontcolor=white@0.55:x=w-tw-30:y=110:box=1:boxcolor=black@0.25:boxborderw=8")
+    if cta:  # end-card, last 3s
+        t0 = max(0.0, float(clip_len) - 3.0)
+        extras += (f",drawtext=fontfile='{fontf}':text='{cta}':fontsize=56:fontcolor=white:"
+                   f"borderw=3:bordercolor=black@0.85:x=(w-tw)/2:y=h*0.72:enable='gte(t\\,{t0:.2f})'")
     return ("[0:v]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,"
-            f"setsar=1,fps=30,{g},ass={ass_path}{fonts}{VIDEO_OUT}")
+            f"setsar=1,fps=30,{g}{fx},ass={ass_path}{fonts}{extras}{VIDEO_OUT}")
 
 
-def compose_bgvideo(bg_video, audio, start, end, ass_path, out, grade=None):
+def compose_bgvideo(bg_video, audio, start, end, ass_path, out, grade=None, film=True, cta=None, disclosure=False):
     """Composite the song audio + karaoke captions over GENERATED footage (model-agnostic).
 
     The background video is looped/trimmed to the clip length and its own audio is discarded —
     we always use the master. This is the integration seam for D-021: whatever model (or hand-made
     web-UI clip) produces the footage, this turns it into a finished, on-spec, captioned clip.
+    `film` adds the handheld/grain finish that de-AIs the look.
     """
     clip_len = round(float(end) - float(start), 2)
     cmd = [FF, "-y", "-stream_loop", "-1", "-i", bg_video, "-ss", str(start), "-i", audio,
-           "-filter_complex", filtergraph_bgvideo(ass_path, clip_len, grade),
+           "-filter_complex", filtergraph_bgvideo(ass_path, clip_len, grade, film, cta, disclosure),
            "-map", "[v]", "-map", "1:a", "-t", f"{clip_len:.2f}",
            "-af", "loudnorm=I=-14:TP=-1.0:LRA=11",
-           "-r", "30", "-c:v", "libx264", "-preset", "medium", "-crf", "19",
+           "-r", "30", "-c:v", "libx264", "-preset", "medium", "-crf", "22",
+           "-maxrate", "12M", "-bufsize", "18M",
            "-pix_fmt", "yuv420p", "-profile:v", "high", "-level", "4.2", "-g", "60",
            "-color_range", "tv", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", out]
     check(cmd)
@@ -109,10 +124,14 @@ if __name__ == "__main__":
     ap.add_argument("--viz", default="cqt", choices=["cqt", "waves", "freqs", "kenburns"])
     ap.add_argument("--grade")
     ap.add_argument("--viz-color")
+    ap.add_argument("--no-film", action="store_true", help="disable the handheld/grain finish (bg-video mode)")
+    ap.add_argument("--cta", help="end-card CTA text (last 3s)")
+    ap.add_argument("--disclosure", action="store_true", help="persistent 'AI-generated visuals' label")
     ap.add_argument("--out", required=True)
     a = ap.parse_args()
     if a.bg_video:
-        compose_bgvideo(a.bg_video, a.audio, a.start, a.end, a.ass, a.out, a.grade)
+        compose_bgvideo(a.bg_video, a.audio, a.start, a.end, a.ass, a.out, a.grade,
+                        film=not a.no_film, cta=a.cta, disclosure=a.disclosure)
     else:
         compose(a.audio, a.image, a.start, a.end, a.ass, a.viz, a.out, a.grade, a.viz_color)
     print("rendered ->", a.out)
