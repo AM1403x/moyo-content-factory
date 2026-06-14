@@ -1,0 +1,86 @@
+{
+  "slug": "free-the-entangle",
+  "words": "/Users/ishita/moyo/songs/free-the-entangle/input/lyrics.aligned.words.json",
+  "rendered": 6,
+  "failed": 0,
+  "clips": [
+    {
+      "id": "free-the-entangle-01-hook_top-cqt",
+      "start": 229.1,
+      "end": 247.1,
+      "score": 55.1844,
+      "template": "hook_top",
+      "viz": "cqt",
+      "ass": "/Users/ishita/moyo/songs/free-the-entangle/work/ass/free-the-entangle-01-hook_top-cqt.ass",
+      "clip": "/Users/ishita/moyo/songs/free-the-entangle/clips/free-the-entangle-01-hook_top-cqt.mp4",
+      "words": "lyrics.aligned.words.json",
+      "status": "rendered",
+      "caption_lines": 16
+    },
+    {
+      "id": "free-the-entangle-02-bold_bottom-waves",
+      "start": 200.2,
+      "end": 218.2,
+      "score": 54.1092,
+      "template": "bold_bottom",
+      "viz": "waves",
+      "ass": "/Users/ishita/moyo/songs/free-the-entangle/work/ass/free-the-entangle-02-bold_bottom-waves.ass",
+      "clip": "/Users/ishita/moyo/songs/free-the-entangle/clips/free-the-entangle-02-bold_bottom-waves.mp4",
+      "words": "lyrics.aligned.words.json",
+      "status": "rendered",
+      "caption_lines": 7
+    },
+    {
+      "id": "free-the-entangle-03-clean_lower-kenburns",
+      "start": 79.1,
+      "end": 97.1,
+      "score": 53.6479,
+      "template": "clean_lower",
+      "viz": "kenburns",
+      "ass": "/Users/ishita/moyo/songs/free-the-entangle/work/ass/free-the-entangle-03-clean_lower-kenburns.ass",
+      "clip": "/Users/ishita/moyo/songs/free-the-entangle/clips/free-the-entangle-03-clean_lower-kenburns.mp4",
+      "words": "lyrics.aligned.words.json",
+      "status": "rendered",
+      "caption_lines": 8
+    },
+    {
+      "id": "free-the-entangle-04-hook_top-waves",
+      "start": 144.9,
+      "end": 162.9,
+      "score": 52.7238,
+      "template": "hook_top",
+      "viz": "waves",
+      "ass": "/Users/ishita/moyo/songs/free-the-entangle/work/ass/free-the-entangle-04-hook_top-waves.ass",
+      "clip": "/Users/ishita/moyo/songs/free-the-entangle/clips/free-the-entangle-04-hook_top-waves.mp4",
+      "words": "lyrics.aligned.words.json",
+      "status": "rendered",
+      "caption_lines": 8
+    },
+    {
+      "id": "free-the-entangle-05-clean_lower-cqt",
+      "start": 255.6,
+      "end": 273.6,
+      "score": 52.1117,
+      "template": "clean_lower",
+      "viz": "cqt",
+      "ass": "/Users/ishita/moyo/songs/free-the-entangle/work/ass/free-the-entangle-05-clean_lower-cqt.ass",
+      "clip": "/Users/ishita/moyo/songs/free-the-entangle/clips/free-the-entangle-05-clean_lower-cqt.mp4",
+      "words": "lyrics.aligned.words.json",
+      "status": "rendered",
+      "caption_lines": 7
+    },
+    {
+      "id": "free-the-entangle-06-bold_bottom-kenburns",
+      "start": 121.8,
+      "end": 139.8,
+      "score": 49.5755,
+      "template": "bold_bottom",
+      "viz": "kenburns",
+      "ass": "/Users/ishita/moyo/songs/free-the-entangle/work/ass/free-the-entangle-06-bold_bottom-kenburns.ass",
+      "clip": "/Users/ishita/moyo/songs/free-the-entangle/clips/free-the-entangle-06-bold_bottom-kenburns.mp4",
+      "words": "lyrics.aligned.words.json",
+      "status": "rendered",
+      "caption_lines": 9
+    }
+  ]
+}

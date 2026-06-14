@@ -1,0 +1,4915 @@
+{
+  "language": "en",
+  "duration": 299.02,
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 4.459999999999998,
+      "end": 12.64,
+      "text": " could the die to let it go if you just start to float",
+      "tokens": [
+        50364,
+        727,
+        264,
+        978,
+        281,
+        718,
+        309,
+        352,
+        498,
+        291,
+        445,
+        722,
+        281,
+        15706,
+        50926
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -2.30074143409729,
+      "compression_ratio": 0.9464285714285714,
+      "no_speech_prob": 0.5417168140411377,
+      "words": [
+        {
+          "word": " could",
+          "start": 4.459999999999998,
+          "end": 5.06,
+          "probability": 0.0001906927500385791
+        },
+        {
+          "word": " the",
+          "start": 5.06,
+          "end": 5.36,
+          "probability": 0.09115760028362274
+        },
+        {
+          "word": " die",
+          "start": 5.36,
+          "end": 5.62,
+          "probability": 0.006320606451481581
+        },
+        {
+          "word": " to",
+          "start": 5.62,
+          "end": 5.88,
+          "probability": 0.5920474529266357
+        },
+        {
+          "word": " let",
+          "start": 5.88,
+          "end": 6.0,
+          "probability": 0.9817463159561157
+        },
+        {
+          "word": " it",
+          "start": 6.0,
+          "end": 6.16,
+          "probability": 0.6485134959220886
+        },
+        {
+          "word": " go",
+          "start": 6.16,
+          "end": 8.3,
+          "probability": 0.9905549883842468
+        },
+        {
+          "word": " if",
+          "start": 8.3,
+          "end": 9.54,
+          "probability": 0.043898556381464005
+        },
+        {
+          "word": " you",
+          "start": 9.54,
+          "end": 9.7,
+          "probability": 0.7604443430900574
+        },
+        {
+          "word": " just",
+          "start": 9.7,
+          "end": 10.1,
+          "probability": 0.0017298921011388302
+        },
+        {
+          "word": " start",
+          "start": 10.1,
+          "end": 10.68,
+          "probability": 0.412644624710083
+        },
+        {
+          "word": " to",
+          "start": 10.68,
+          "end": 12.34,
+          "probability": 0.9186631441116333
+        },
+        {
+          "word": " float",
+          "start": 12.34,
+          "end": 12.64,
+          "probability": 0.2378339171409607
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "seek": 3000,
+      "start": 31.080000000000002,
+      "end": 35.68,
+      "text": " Walking roads I chose before Carried weight I can no more",
+      "tokens": [
+        50364,
+        26964,
+        11344,
+        286,
+        5111,
+        949,
+        2741,
+        2428,
+        3364,
+        286,
+        393,
+        572,
+        544,
+        50656
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.34066162109375,
+      "compression_ratio": 1.5544041450777202,
+      "no_speech_prob": 0.9137059450149536,
+      "words": [
+        {
+          "word": " Walking",
+          "start": 31.080000000000002,
+          "end": 31.76,
+          "probability": 0.003991383593529463
+        },
+        {
+          "word": " roads",
+          "start": 31.76,
+          "end": 32.14,
+          "probability": 0.3119432032108307
+        },
+        {
+          "word": " I",
+          "start": 32.14,
+          "end": 32.32,
+          "probability": 0.8418348431587219
+        },
+        {
+          "word": " chose",
+          "start": 32.32,
+          "end": 32.68,
+          "probability": 0.881100058555603
+        },
+        {
+          "word": " before",
+          "start": 32.68,
+          "end": 33.62,
+          "probability": 0.9675836563110352
+        },
+        {
+          "word": " Carried",
+          "start": 33.62,
+          "end": 34.12,
+          "probability": 0.7926774322986603
+        },
+        {
+          "word": " weight",
+          "start": 34.12,
+          "end": 34.38,
+          "probability": 0.29180601239204407
+        },
+        {
+          "word": " I",
+          "start": 34.38,
+          "end": 34.78,
+          "probability": 0.9221925139427185
+        },
+        {
+          "word": " can",
+          "start": 34.78,
+          "end": 34.96,
+          "probability": 0.9730619192123413
+        },
+        {
+          "word": " no",
+          "start": 34.96,
+          "end": 35.34,
+          "probability": 0.8808469772338867
+        },
+        {
+          "word": " more",
+          "start": 35.34,
+          "end": 35.68,
+          "probability": 0.9791354537010193
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "seek": 3000,
+      "start": 35.68,
+      "end": 40.42,
+      "text": " Every step I see it clear I was holding on to fear",
+      "tokens": [
+        50656,
+        2048,
+        1823,
+        286,
+        536,
+        309,
+        1850,
+        286,
+        390,
+        5061,
+        322,
+        281,
+        4240,
+        50880
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.34066162109375,
+      "compression_ratio": 1.5544041450777202,
+      "no_speech_prob": 0.9137059450149536,
+      "words": [
+        {
+          "word": " Every",
+          "start": 35.68,
+          "end": 36.38,
+          "probability": 0.9689061045646667
+        },
+        {
+          "word": " step",
+          "start": 36.38,
+          "end": 36.7,
+          "probability": 0.9945722222328186
+        },
+        {
+          "word": " I",
+          "start": 36.7,
+          "end": 37.1,
+          "probability": 0.9631446003913879
+        },
+        {
+          "word": " see",
+          "start": 37.1,
+          "end": 37.44,
+          "probability": 0.987872838973999
+        },
+        {
+          "word": " it",
+          "start": 37.44,
+          "end": 37.7,
+          "probability": 0.7339971661567688
+        },
+        {
+          "word": " clear",
+          "start": 37.7,
+          "end": 37.9,
+          "probability": 0.9956926703453064
+        },
+        {
+          "word": " I",
+          "start": 37.9,
+          "end": 38.5,
+          "probability": 0.9739108681678772
+        },
+        {
+          "word": " was",
+          "start": 38.5,
+          "end": 38.78,
+          "probability": 0.9965710639953613
+        },
+        {
+          "word": " holding",
+          "start": 38.78,
+          "end": 39.26,
+          "probability": 0.983900785446167
+        },
+        {
+          "word": " on",
+          "start": 39.26,
+          "end": 39.62,
+          "probability": 0.9497255682945251
+        },
+        {
+          "word": " to",
+          "start": 39.62,
+          "end": 39.98,
+          "probability": 0.9379687309265137
+        },
+        {
+          "word": " fear",
+          "start": 39.98,
+          "end": 40.42,
+          "probability": 0.9591312408447266
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "seek": 3000,
+      "start": 40.42,
+      "end": 45.06,
+      "text": " Threads I wore, bite tight so tight Now I see them in the light",
+      "tokens": [
+        50880,
+        334,
+        2538,
+        82,
+        286,
+        13857,
+        11,
+        7988,
+        4524,
+        370,
+        4524,
+        823,
+        286,
+        536,
+        552,
+        294,
+        264,
+        1442,
+        51116
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.34066162109375,
+      "compression_ratio": 1.5544041450777202,
+      "no_speech_prob": 0.9137059450149536,
+      "words": [
+        {
+          "word": " Threads",
+          "start": 40.42,
+          "end": 40.98,
+          "probability": 0.6052303413550059
+        },
+        {
+          "word": " I",
+          "start": 40.98,
+          "end": 41.2,
+          "probability": 0.926352858543396
+        },
+        {
+          "word": " wore,",
+          "start": 41.2,
+          "end": 41.34,
+          "probability": 0.9377173781394958
+        },
+        {
+          "word": " bite",
+          "start": 41.44,
+          "end": 41.68,
+          "probability": 0.2402217835187912
+        },
+        {
+          "word": " tight",
+          "start": 41.68,
+          "end": 41.9,
+          "probability": 0.6255606412887573
+        },
+        {
+          "word": " so",
+          "start": 41.9,
+          "end": 42.24,
+          "probability": 0.667428731918335
+        },
+        {
+          "word": " tight",
+          "start": 42.24,
+          "end": 42.52,
+          "probability": 0.9843295216560364
+        },
+        {
+          "word": " Now",
+          "start": 42.52,
+          "end": 43.16,
+          "probability": 0.9706504940986633
+        },
+        {
+          "word": " I",
+          "start": 43.16,
+          "end": 43.44,
+          "probability": 0.9850983619689941
+        },
+        {
+          "word": " see",
+          "start": 43.44,
+          "end": 43.64,
+          "probability": 0.9980878233909607
+        },
+        {
+          "word": " them",
+          "start": 43.64,
+          "end": 43.96,
+          "probability": 0.9955651164054871
+        },
+        {
+          "word": " in",
+          "start": 43.96,
+          "end": 44.28,
+          "probability": 0.9940949082374573
+        },
+        {
+          "word": " the",
+          "start": 44.28,
+          "end": 44.6,
+          "probability": 0.9925925135612488
+        },
+        {
+          "word": " light",
+          "start": 44.6,
+          "end": 45.06,
+          "probability": 0.9897979497909546
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "seek": 3000,
+      "start": 45.06,
+      "end": 49.38,
+      "text": " Every chain I thought was fake Was a door I didn't break",
+      "tokens": [
+        51116,
+        2048,
+        5021,
+        286,
+        1194,
+        390,
+        7592,
+        3027,
+        257,
+        2853,
+        286,
+        994,
+        380,
+        1821,
+        51328
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.34066162109375,
+      "compression_ratio": 1.5544041450777202,
+      "no_speech_prob": 0.9137059450149536,
+      "words": [
+        {
+          "word": " Every",
+          "start": 45.06,
+          "end": 45.64,
+          "probability": 0.9929419755935669
+        },
+        {
+          "word": " chain",
+          "start": 45.64,
+          "end": 45.98,
+          "probability": 0.9675736427307129
+        },
+        {
+          "word": " I",
+          "start": 45.98,
+          "end": 46.32,
+          "probability": 0.9770765900611877
+        },
+        {
+          "word": " thought",
+          "start": 46.32,
+          "end": 46.5,
+          "probability": 0.9028326272964478
+        },
+        {
+          "word": " was",
+          "start": 46.5,
+          "end": 46.92,
+          "probability": 0.9969084858894348
+        },
+        {
+          "word": " fake",
+          "start": 46.92,
+          "end": 47.3,
+          "probability": 0.33149781823158264
+        },
+        {
+          "word": " Was",
+          "start": 47.3,
+          "end": 47.8,
+          "probability": 0.9622321724891663
+        },
+        {
+          "word": " a",
+          "start": 47.8,
+          "end": 48.06,
+          "probability": 0.8485351204872131
+        },
+        {
+          "word": " door",
+          "start": 48.06,
+          "end": 48.26,
+          "probability": 0.9972444772720337
+        },
+        {
+          "word": " I",
+          "start": 48.26,
+          "end": 48.62,
+          "probability": 0.9852820038795471
+        },
+        {
+          "word": " didn't",
+          "start": 48.62,
+          "end": 49.08,
+          "probability": 0.9952922165393829
+        },
+        {
+          "word": " break",
+          "start": 49.08,
+          "end": 49.38,
+          "probability": 0.9823869466781616
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "seek": 3000,
+      "start": 49.38,
+      "end": 51.16,
+      "text": " I release I realign",
+      "tokens": [
+        51328,
+        286,
+        4374,
+        286,
+        957,
+        788,
+        51436
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.34066162109375,
+      "compression_ratio": 1.5544041450777202,
+      "no_speech_prob": 0.9137059450149536,
+      "words": [
+        {
+          "word": " I",
+          "start": 49.38,
+          "end": 49.68,
+          "probability": 0.7266790866851807
+        },
+        {
+          "word": " release",
+          "start": 49.68,
+          "end": 50.02,
+          "probability": 0.8313233852386475
+        },
+        {
+          "word": " I",
+          "start": 50.02,
+          "end": 50.4,
+          "probability": 0.3305082619190216
+        },
+        {
+          "word": " realign",
+          "start": 50.4,
+          "end": 51.16,
+          "probability": 0.730204775929451
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "seek": 3000,
+      "start": 51.16,
+      "end": 55.94,
+      "text": " What is yours is not mine I step back into my soul",
+      "tokens": [
+        51436,
+        708,
+        307,
+        6342,
+        307,
+        406,
+        3892,
+        286,
+        1823,
+        646,
+        666,
+        452,
+        5133,
+        51664
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.34066162109375,
+      "compression_ratio": 1.5544041450777202,
+      "no_speech_prob": 0.9137059450149536,
+      "words": [
+        {
+          "word": " What",
+          "start": 51.16,
+          "end": 51.84,
+          "probability": 0.7262105345726013
+        },
+        {
+          "word": " is",
+          "start": 51.84,
+          "end": 52.14,
+          "probability": 0.9952287673950195
+        },
+        {
+          "word": " yours",
+          "start": 52.14,
+          "end": 52.38,
+          "probability": 0.9808303117752075
+        },
+        {
+          "word": " is",
+          "start": 52.38,
+          "end": 52.72,
+          "probability": 0.8081892132759094
+        },
+        {
+          "word": " not",
+          "start": 52.72,
+          "end": 53.2,
+          "probability": 0.9763696789741516
+        },
+        {
+          "word": " mine",
+          "start": 53.2,
+          "end": 53.44,
+          "probability": 0.9956939220428467
+        },
+        {
+          "word": " I",
+          "start": 53.44,
+          "end": 53.98,
+          "probability": 0.951077938079834
+        },
+        {
+          "word": " step",
+          "start": 53.98,
+          "end": 54.28,
+          "probability": 0.9799198508262634
+        },
+        {
+          "word": " back",
+          "start": 54.28,
+          "end": 54.68,
+          "probability": 0.998082160949707
+        },
+        {
+          "word": " into",
+          "start": 54.68,
+          "end": 55.12,
+          "probability": 0.97580486536026
+        },
+        {
+          "word": " my",
+          "start": 55.12,
+          "end": 55.58,
+          "probability": 0.9965961575508118
+        },
+        {
+          "word": " soul",
+          "start": 55.58,
+          "end": 55.94,
+          "probability": 0.9877564907073975
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "seek": 5594,
+      "start": 55.94,
+      "end": 57.94,
+      "text": " I remember I'm whole",
+      "tokens": [
+        50368,
+        286,
+        1604,
+        286,
+        478,
+        1379,
+        50464
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2286572690869941,
+      "compression_ratio": 1.4513888888888888,
+      "no_speech_prob": 0.5190943479537964,
+      "words": [
+        {
+          "word": " I",
+          "start": 55.94,
+          "end": 56.52,
+          "probability": 0.6356045007705688
+        },
+        {
+          "word": " remember",
+          "start": 56.52,
+          "end": 57.08,
+          "probability": 0.8403967022895813
+        },
+        {
+          "word": " I'm",
+          "start": 57.08,
+          "end": 57.9,
+          "probability": 0.8042670488357544
+        },
+        {
+          "word": " whole",
+          "start": 57.9,
+          "end": 58.41,
+          "probability": 0.485647052526474
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "seek": 5594,
+      "start": 58.54,
+      "end": 67.34,
+      "text": " Free the entangle, let it fall away I choose my path, I walk my way",
+      "tokens": [
+        50496,
+        11551,
+        264,
+        948,
+        7846,
+        11,
+        718,
+        309,
+        2100,
+        1314,
+        286,
+        2826,
+        452,
+        3100,
+        11,
+        286,
+        1792,
+        452,
+        636,
+        50892
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2286572690869941,
+      "compression_ratio": 1.4513888888888888,
+      "no_speech_prob": 0.5190943479537964,
+      "words": [
+        {
+          "word": " Free",
+          "start": 58.54,
+          "end": 59.08,
+          "probability": 0.639108419418335
+        },
+        {
+          "word": " the",
+          "start": 59.08,
+          "end": 59.48,
+          "probability": 0.9884606599807739
+        },
+        {
+          "word": " entangle,",
+          "start": 59.48,
+          "end": 60.02,
+          "probability": 0.8239896297454834
+        },
+        {
+          "word": " let",
+          "start": 60.02,
+          "end": 60.42,
+          "probability": 0.9489349722862244
+        },
+        {
+          "word": " it",
+          "start": 60.42,
+          "end": 61.18,
+          "probability": 0.9965279698371887
+        },
+        {
+          "word": " fall",
+          "start": 61.18,
+          "end": 61.66,
+          "probability": 0.8468944430351257
+        },
+        {
+          "word": " away",
+          "start": 61.66,
+          "end": 62.36,
+          "probability": 0.9916017651557922
+        },
+        {
+          "word": " I",
+          "start": 62.36,
+          "end": 63.66,
+          "probability": 0.9253899455070496
+        },
+        {
+          "word": " choose",
+          "start": 63.66,
+          "end": 63.86,
+          "probability": 0.9399796724319458
+        },
+        {
+          "word": " my",
+          "start": 63.86,
+          "end": 64.28,
+          "probability": 0.9972437620162964
+        },
+        {
+          "word": " path,",
+          "start": 64.28,
+          "end": 64.76,
+          "probability": 0.9971681237220764
+        },
+        {
+          "word": " I",
+          "start": 64.76,
+          "end": 65.3,
+          "probability": 0.995453953742981
+        },
+        {
+          "word": " walk",
+          "start": 65.3,
+          "end": 66.1,
+          "probability": 0.8338258862495422
+        },
+        {
+          "word": " my",
+          "start": 66.1,
+          "end": 66.52,
+          "probability": 0.9978437423706055
+        },
+        {
+          "word": " way",
+          "start": 66.52,
+          "end": 67.34,
+          "probability": 0.9974309802055359
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "seek": 5594,
+      "start": 68.02,
+      "end": 74.82,
+      "text": " No more chasing what I hold I act with hard release control",
+      "tokens": [
+        50968,
+        883,
+        544,
+        17876,
+        437,
+        286,
+        1797,
+        286,
+        605,
+        365,
+        1152,
+        4374,
+        1969,
+        51296
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2286572690869941,
+      "compression_ratio": 1.4513888888888888,
+      "no_speech_prob": 0.5190943479537964,
+      "words": [
+        {
+          "word": " No",
+          "start": 67.97,
+          "end": 68.48,
+          "probability": 0.979761004447937
+        },
+        {
+          "word": " more",
+          "start": 68.48,
+          "end": 68.78,
+          "probability": 0.99847012758255
+        },
+        {
+          "word": " chasing",
+          "start": 68.78,
+          "end": 69.2,
+          "probability": 0.8484231233596802
+        },
+        {
+          "word": " what",
+          "start": 69.2,
+          "end": 69.68,
+          "probability": 0.9822470545768738
+        },
+        {
+          "word": " I",
+          "start": 69.68,
+          "end": 70.5,
+          "probability": 0.995318591594696
+        },
+        {
+          "word": " hold",
+          "start": 70.5,
+          "end": 71.58,
+          "probability": 0.8878574967384338
+        },
+        {
+          "word": " I",
+          "start": 71.58,
+          "end": 72.82,
+          "probability": 0.9468733668327332
+        },
+        {
+          "word": " act",
+          "start": 72.82,
+          "end": 73.1,
+          "probability": 0.9955456256866455
+        },
+        {
+          "word": " with",
+          "start": 73.1,
+          "end": 73.38,
+          "probability": 0.9957689046859741
+        },
+        {
+          "word": " hard",
+          "start": 73.38,
+          "end": 73.74,
+          "probability": 0.5661079287528992
+        },
+        {
+          "word": " release",
+          "start": 73.74,
+          "end": 74.22,
+          "probability": 0.6905553340911865
+        },
+        {
+          "word": " control",
+          "start": 74.22,
+          "end": 74.82,
+          "probability": 0.9052469730377197
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "seek": 5594,
+      "start": 77.06,
+      "end": 79.86,
+      "text": " Free the entangle, feel the flow",
+      "tokens": [
+        51420,
+        11551,
+        264,
+        948,
+        7846,
+        11,
+        841,
+        264,
+        3095,
+        51524
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2286572690869941,
+      "compression_ratio": 1.4513888888888888,
+      "no_speech_prob": 0.5190943479537964,
+      "words": [
+        {
+          "word": " Free",
+          "start": 77.00999999999999,
+          "end": 77.52,
+          "probability": 0.9384335875511169
+        },
+        {
+          "word": " the",
+          "start": 77.52,
+          "end": 77.92,
+          "probability": 0.9970617890357971
+        },
+        {
+          "word": " entangle,",
+          "start": 77.92,
+          "end": 78.46,
+          "probability": 0.9894827902317047
+        },
+        {
+          "word": " feel",
+          "start": 78.5,
+          "end": 78.86,
+          "probability": 0.9874589443206787
+        },
+        {
+          "word": " the",
+          "start": 78.86,
+          "end": 79.24,
+          "probability": 0.998439371585846
+        },
+        {
+          "word": " flow",
+          "start": 79.24,
+          "end": 79.86,
+          "probability": 0.9874690771102905
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "seek": 5594,
+      "start": 81.86,
+      "end": 84.2,
+      "text": " What I am I've always known",
+      "tokens": [
+        51660,
+        708,
+        286,
+        669,
+        286,
+        600,
+        1009,
+        2570,
+        51772
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.2286572690869941,
+      "compression_ratio": 1.4513888888888888,
+      "no_speech_prob": 0.5190943479537964,
+      "words": [
+        {
+          "word": " What",
+          "start": 81.71,
+          "end": 82.22,
+          "probability": 0.6668646335601807
+        },
+        {
+          "word": " I",
+          "start": 82.22,
+          "end": 82.78,
+          "probability": 0.9943374991416931
+        },
+        {
+          "word": " am",
+          "start": 82.78,
+          "end": 83.0,
+          "probability": 0.9930917024612427
+        },
+        {
+          "word": " I've",
+          "start": 83.0,
+          "end": 83.4,
+          "probability": 0.6198407709598541
+        },
+        {
+          "word": " always",
+          "start": 83.4,
+          "end": 83.8,
+          "probability": 0.996959924697876
+        },
+        {
+          "word": " known",
+          "start": 83.8,
+          "end": 84.2,
+          "probability": 0.9952918291091919
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "seek": 8594,
+      "start": 85.94,
+      "end": 93.8,
+      "text": " Do the work and let it be I am action, I am free",
+      "tokens": [
+        50392,
+        1144,
+        264,
+        589,
+        293,
+        718,
+        309,
+        312,
+        286,
+        669,
+        3069,
+        11,
+        286,
+        669,
+        1737,
+        50720
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.08600736827385135,
+      "compression_ratio": 1.5053191489361701,
+      "no_speech_prob": 0.023082725703716278,
+      "words": [
+        {
+          "word": " Do",
+          "start": 85.94,
+          "end": 85.94,
+          "probability": 0.048436228185892105
+        },
+        {
+          "word": " the",
+          "start": 85.94,
+          "end": 87.28,
+          "probability": 0.9013723134994507
+        },
+        {
+          "word": " work",
+          "start": 87.28,
+          "end": 87.58,
+          "probability": 0.9658754467964172
+        },
+        {
+          "word": " and",
+          "start": 87.58,
+          "end": 87.78,
+          "probability": 0.9339137077331543
+        },
+        {
+          "word": " let",
+          "start": 87.78,
+          "end": 88.18,
+          "probability": 0.989503026008606
+        },
+        {
+          "word": " it",
+          "start": 88.18,
+          "end": 88.54,
+          "probability": 0.9929676055908203
+        },
+        {
+          "word": " be",
+          "start": 88.54,
+          "end": 90.92,
+          "probability": 0.973163366317749
+        },
+        {
+          "word": " I",
+          "start": 90.92,
+          "end": 91.54,
+          "probability": 0.6962321996688843
+        },
+        {
+          "word": " am",
+          "start": 91.54,
+          "end": 91.92,
+          "probability": 0.9722127914428711
+        },
+        {
+          "word": " action,",
+          "start": 91.92,
+          "end": 92.28,
+          "probability": 0.861271858215332
+        },
+        {
+          "word": " I",
+          "start": 92.28,
+          "end": 92.74,
+          "probability": 0.9865068197250366
+        },
+        {
+          "word": " am",
+          "start": 92.74,
+          "end": 93.08,
+          "probability": 0.9943451881408691
+        },
+        {
+          "word": " free",
+          "start": 93.08,
+          "end": 93.8,
+          "probability": 0.9772158861160278
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "seek": 8594,
+      "start": 95.74,
+      "end": 100.34,
+      "text": " Familiar pain I used to know Safe in places I won't grow",
+      "tokens": [
+        50856,
+        7342,
+        4600,
+        1822,
+        286,
+        1143,
+        281,
+        458,
+        27030,
+        294,
+        3190,
+        286,
+        1582,
+        380,
+        1852,
+        51088
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.08600736827385135,
+      "compression_ratio": 1.5053191489361701,
+      "no_speech_prob": 0.023082725703716278,
+      "words": [
+        {
+          "word": " Familiar",
+          "start": 95.74,
+          "end": 96.46,
+          "probability": 0.8446351289749146
+        },
+        {
+          "word": " pain",
+          "start": 96.46,
+          "end": 96.8,
+          "probability": 0.9362706542015076
+        },
+        {
+          "word": " I",
+          "start": 96.8,
+          "end": 97.08,
+          "probability": 0.7286273241043091
+        },
+        {
+          "word": " used",
+          "start": 97.08,
+          "end": 97.46,
+          "probability": 0.9391646385192871
+        },
+        {
+          "word": " to",
+          "start": 97.46,
+          "end": 97.72,
+          "probability": 0.9965292811393738
+        },
+        {
+          "word": " know",
+          "start": 97.72,
+          "end": 98.16,
+          "probability": 0.8913781046867371
+        },
+        {
+          "word": " Safe",
+          "start": 98.16,
+          "end": 98.64,
+          "probability": 0.8472452163696289
+        },
+        {
+          "word": " in",
+          "start": 98.64,
+          "end": 98.84,
+          "probability": 0.9419639110565186
+        },
+        {
+          "word": " places",
+          "start": 98.84,
+          "end": 99.28,
+          "probability": 0.990138053894043
+        },
+        {
+          "word": " I",
+          "start": 99.28,
+          "end": 99.7,
+          "probability": 0.9353353977203369
+        },
+        {
+          "word": " won't",
+          "start": 99.7,
+          "end": 99.94,
+          "probability": 0.978129506111145
+        },
+        {
+          "word": " grow",
+          "start": 99.94,
+          "end": 100.34,
+          "probability": 0.6103162169456482
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "seek": 8594,
+      "start": 100.34,
+      "end": 105.22,
+      "text": " Now I step where I can't see That's the path that's calling me",
+      "tokens": [
+        51088,
+        823,
+        286,
+        1823,
+        689,
+        286,
+        393,
+        380,
+        536,
+        663,
+        311,
+        264,
+        3100,
+        300,
+        311,
+        5141,
+        385,
+        51320
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.08600736827385135,
+      "compression_ratio": 1.5053191489361701,
+      "no_speech_prob": 0.023082725703716278,
+      "words": [
+        {
+          "word": " Now",
+          "start": 100.34,
+          "end": 100.9,
+          "probability": 0.9773337244987488
+        },
+        {
+          "word": " I",
+          "start": 100.9,
+          "end": 101.14,
+          "probability": 0.9830709099769592
+        },
+        {
+          "word": " step",
+          "start": 101.14,
+          "end": 101.3,
+          "probability": 0.9735453724861145
+        },
+        {
+          "word": " where",
+          "start": 101.3,
+          "end": 101.66,
+          "probability": 0.9948988556861877
+        },
+        {
+          "word": " I",
+          "start": 101.66,
+          "end": 101.9,
+          "probability": 0.996356725692749
+        },
+        {
+          "word": " can't",
+          "start": 101.9,
+          "end": 102.3,
+          "probability": 0.9119619727134705
+        },
+        {
+          "word": " see",
+          "start": 102.3,
+          "end": 102.66,
+          "probability": 0.9808581471443176
+        },
+        {
+          "word": " That's",
+          "start": 102.66,
+          "end": 103.28,
+          "probability": 0.9846645295619965
+        },
+        {
+          "word": " the",
+          "start": 103.28,
+          "end": 103.46,
+          "probability": 0.9966539144515991
+        },
+        {
+          "word": " path",
+          "start": 103.46,
+          "end": 103.64,
+          "probability": 0.9967009425163269
+        },
+        {
+          "word": " that's",
+          "start": 103.64,
+          "end": 104.0,
+          "probability": 0.9877205491065979
+        },
+        {
+          "word": " calling",
+          "start": 104.0,
+          "end": 104.4,
+          "probability": 0.9880210757255554
+        },
+        {
+          "word": " me",
+          "start": 104.4,
+          "end": 105.22,
+          "probability": 0.9980450868606567
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "seek": 8594,
+      "start": 105.22,
+      "end": 109.64,
+      "text": " Heaven's strange but I will go Leave the hell I used to know",
+      "tokens": [
+        51320,
+        13676,
+        311,
+        5861,
+        457,
+        286,
+        486,
+        352,
+        9825,
+        264,
+        4921,
+        286,
+        1143,
+        281,
+        458,
+        51552
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.08600736827385135,
+      "compression_ratio": 1.5053191489361701,
+      "no_speech_prob": 0.023082725703716278,
+      "words": [
+        {
+          "word": " Heaven's",
+          "start": 105.22,
+          "end": 105.9,
+          "probability": 0.8788463771343231
+        },
+        {
+          "word": " strange",
+          "start": 105.9,
+          "end": 106.08,
+          "probability": 0.9606615304946899
+        },
+        {
+          "word": " but",
+          "start": 106.08,
+          "end": 106.32,
+          "probability": 0.6050024032592773
+        },
+        {
+          "word": " I",
+          "start": 106.32,
+          "end": 106.7,
+          "probability": 0.9947482943534851
+        },
+        {
+          "word": " will",
+          "start": 106.7,
+          "end": 106.96,
+          "probability": 0.9784270524978638
+        },
+        {
+          "word": " go",
+          "start": 106.96,
+          "end": 107.42,
+          "probability": 0.9576902389526367
+        },
+        {
+          "word": " Leave",
+          "start": 107.42,
+          "end": 107.82,
+          "probability": 0.9514715671539307
+        },
+        {
+          "word": " the",
+          "start": 107.82,
+          "end": 108.16,
+          "probability": 0.9947755336761475
+        },
+        {
+          "word": " hell",
+          "start": 108.16,
+          "end": 108.28,
+          "probability": 0.9733924865722656
+        },
+        {
+          "word": " I",
+          "start": 108.28,
+          "end": 108.58,
+          "probability": 0.9950742125511169
+        },
+        {
+          "word": " used",
+          "start": 108.58,
+          "end": 108.94,
+          "probability": 0.9825442433357239
+        },
+        {
+          "word": " to",
+          "start": 108.94,
+          "end": 109.24,
+          "probability": 0.9982537627220154
+        },
+        {
+          "word": " know",
+          "start": 109.24,
+          "end": 109.64,
+          "probability": 0.99871826171875
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "seek": 8594,
+      "start": 109.64,
+      "end": 114.08,
+      "text": " Every fear along the way Is the price I choose to pay",
+      "tokens": [
+        51552,
+        2048,
+        4240,
+        2051,
+        264,
+        636,
+        1119,
+        264,
+        3218,
+        286,
+        2826,
+        281,
+        1689,
+        51756
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.08600736827385135,
+      "compression_ratio": 1.5053191489361701,
+      "no_speech_prob": 0.023082725703716278,
+      "words": [
+        {
+          "word": " Every",
+          "start": 109.64,
+          "end": 110.34,
+          "probability": 0.9914014935493469
+        },
+        {
+          "word": " fear",
+          "start": 110.34,
+          "end": 110.78,
+          "probability": 0.9980126619338989
+        },
+        {
+          "word": " along",
+          "start": 110.78,
+          "end": 111.32,
+          "probability": 0.9984086155891418
+        },
+        {
+          "word": " the",
+          "start": 111.32,
+          "end": 111.6,
+          "probability": 0.9988417029380798
+        },
+        {
+          "word": " way",
+          "start": 111.6,
+          "end": 112.06,
+          "probability": 0.9993634819984436
+        },
+        {
+          "word": " Is",
+          "start": 112.06,
+          "end": 112.48,
+          "probability": 0.9027095437049866
+        },
+        {
+          "word": " the",
+          "start": 112.48,
+          "end": 112.7,
+          "probability": 0.9984291195869446
+        },
+        {
+          "word": " price",
+          "start": 112.7,
+          "end": 112.94,
+          "probability": 0.9980351328849792
+        },
+        {
+          "word": " I",
+          "start": 112.94,
+          "end": 113.22,
+          "probability": 0.9953631162643433
+        },
+        {
+          "word": " choose",
+          "start": 113.22,
+          "end": 113.46,
+          "probability": 0.9605715274810791
+        },
+        {
+          "word": " to",
+          "start": 113.46,
+          "end": 113.88,
+          "probability": 0.999299168586731
+        },
+        {
+          "word": " pay",
+          "start": 113.88,
+          "end": 114.08,
+          "probability": 0.9974383115768433
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "seek": 11408,
+      "start": 114.8,
+      "end": 119.3,
+      "text": " No more grass, no more clean I don't own a single thing",
+      "tokens": [
+        50400,
+        883,
+        544,
+        8054,
+        11,
+        572,
+        544,
+        2541,
+        286,
+        500,
+        380,
+        1065,
+        257,
+        2167,
+        551,
+        50628
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.1089326353634105,
+      "compression_ratio": 1.4782608695652173,
+      "no_speech_prob": 0.0081543680280447,
+      "words": [
+        {
+          "word": " No",
+          "start": 114.8,
+          "end": 115.22,
+          "probability": 0.42716455459594727
+        },
+        {
+          "word": " more",
+          "start": 115.22,
+          "end": 115.52,
+          "probability": 0.9268900752067566
+        },
+        {
+          "word": " grass,",
+          "start": 115.52,
+          "end": 115.98,
+          "probability": 0.972201406955719
+        },
+        {
+          "word": " no",
+          "start": 116.28,
+          "end": 116.4,
+          "probability": 0.9586977362632751
+        },
+        {
+          "word": " more",
+          "start": 116.4,
+          "end": 116.7,
+          "probability": 0.9982284903526306
+        },
+        {
+          "word": " clean",
+          "start": 116.7,
+          "end": 116.9,
+          "probability": 0.2587793171405792
+        },
+        {
+          "word": " I",
+          "start": 116.9,
+          "end": 117.48,
+          "probability": 0.6936009526252747
+        },
+        {
+          "word": " don't",
+          "start": 117.48,
+          "end": 117.92,
+          "probability": 0.9835344851016998
+        },
+        {
+          "word": " own",
+          "start": 117.92,
+          "end": 118.16,
+          "probability": 0.9451592564582825
+        },
+        {
+          "word": " a",
+          "start": 118.16,
+          "end": 118.4,
+          "probability": 0.9953685998916626
+        },
+        {
+          "word": " single",
+          "start": 118.4,
+          "end": 119.02,
+          "probability": 0.9975710511207581
+        },
+        {
+          "word": " thing",
+          "start": 119.02,
+          "end": 119.3,
+          "probability": 0.9838920831680298
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "seek": 11408,
+      "start": 119.3,
+      "end": 125.28,
+      "text": " I just move, I just give This is how I'm meant to live",
+      "tokens": [
+        50628,
+        286,
+        445,
+        1286,
+        11,
+        286,
+        445,
+        976,
+        639,
+        307,
+        577,
+        286,
+        478,
+        4140,
+        281,
+        1621,
+        50848
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.1089326353634105,
+      "compression_ratio": 1.4782608695652173,
+      "no_speech_prob": 0.0081543680280447,
+      "words": [
+        {
+          "word": " I",
+          "start": 119.3,
+          "end": 119.84,
+          "probability": 0.9086337685585022
+        },
+        {
+          "word": " just",
+          "start": 119.84,
+          "end": 120.16,
+          "probability": 0.9939565658569336
+        },
+        {
+          "word": " move,",
+          "start": 120.16,
+          "end": 120.5,
+          "probability": 0.9828961491584778
+        },
+        {
+          "word": " I",
+          "start": 120.74,
+          "end": 121.0,
+          "probability": 0.9954319000244141
+        },
+        {
+          "word": " just",
+          "start": 121.0,
+          "end": 121.4,
+          "probability": 0.9988974332809448
+        },
+        {
+          "word": " give",
+          "start": 121.4,
+          "end": 121.8,
+          "probability": 0.997512698173523
+        },
+        {
+          "word": " This",
+          "start": 121.8,
+          "end": 122.16,
+          "probability": 0.8405855298042297
+        },
+        {
+          "word": " is",
+          "start": 122.16,
+          "end": 122.5,
+          "probability": 0.9839820265769958
+        },
+        {
+          "word": " how",
+          "start": 122.5,
+          "end": 122.78,
+          "probability": 0.996772825717926
+        },
+        {
+          "word": " I'm",
+          "start": 122.78,
+          "end": 123.14,
+          "probability": 0.9448776245117188
+        },
+        {
+          "word": " meant",
+          "start": 123.14,
+          "end": 123.4,
+          "probability": 0.9984697699546814
+        },
+        {
+          "word": " to",
+          "start": 123.4,
+          "end": 123.82,
+          "probability": 0.9987634420394897
+        },
+        {
+          "word": " live",
+          "start": 123.82,
+          "end": 125.28,
+          "probability": 0.9974011182785034
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "seek": 11408,
+      "start": 125.28,
+      "end": 134.92,
+      "text": " Free the entangle, let it fall away I choose my path, I walk my way",
+      "tokens": [
+        50936,
+        11551,
+        264,
+        948,
+        7846,
+        11,
+        718,
+        309,
+        2100,
+        1314,
+        286,
+        2826,
+        452,
+        3100,
+        11,
+        286,
+        1792,
+        452,
+        636,
+        51332
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.1089326353634105,
+      "compression_ratio": 1.4782608695652173,
+      "no_speech_prob": 0.0081543680280447,
+      "words": [
+        {
+          "word": " Free",
+          "start": 125.28,
+          "end": 126.02,
+          "probability": 0.9386037588119507
+        },
+        {
+          "word": " the",
+          "start": 126.02,
+          "end": 126.44,
+          "probability": 0.9954441785812378
+        },
+        {
+          "word": " entangle,",
+          "start": 126.44,
+          "end": 127.0,
+          "probability": 0.7573273181915283
+        },
+        {
+          "word": " let",
+          "start": 127.0,
+          "end": 127.36,
+          "probability": 0.9802242517471313
+        },
+        {
+          "word": " it",
+          "start": 127.36,
+          "end": 128.12,
+          "probability": 0.9958567023277283
+        },
+        {
+          "word": " fall",
+          "start": 128.12,
+          "end": 128.56,
+          "probability": 0.9406130313873291
+        },
+        {
+          "word": " away",
+          "start": 128.56,
+          "end": 129.38,
+          "probability": 0.9891531467437744
+        },
+        {
+          "word": " I",
+          "start": 129.38,
+          "end": 130.58,
+          "probability": 0.8615947365760803
+        },
+        {
+          "word": " choose",
+          "start": 130.58,
+          "end": 130.82,
+          "probability": 0.9512481093406677
+        },
+        {
+          "word": " my",
+          "start": 130.82,
+          "end": 131.22,
+          "probability": 0.997815728187561
+        },
+        {
+          "word": " path,",
+          "start": 131.22,
+          "end": 131.7,
+          "probability": 0.9983370304107666
+        },
+        {
+          "word": " I",
+          "start": 131.7,
+          "end": 132.3,
+          "probability": 0.9972151517868042
+        },
+        {
+          "word": " walk",
+          "start": 132.3,
+          "end": 133.08,
+          "probability": 0.9560196995735168
+        },
+        {
+          "word": " my",
+          "start": 133.08,
+          "end": 133.48,
+          "probability": 0.9980273842811584
+        },
+        {
+          "word": " way",
+          "start": 133.48,
+          "end": 134.92,
+          "probability": 0.9957544803619385
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "seek": 11408,
+      "start": 134.92,
+      "end": 141.72,
+      "text": " No more chasing what I hold I act with hard release control",
+      "tokens": [
+        51408,
+        883,
+        544,
+        17876,
+        437,
+        286,
+        1797,
+        286,
+        605,
+        365,
+        1152,
+        4374,
+        1969,
+        51736
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.1089326353634105,
+      "compression_ratio": 1.4782608695652173,
+      "no_speech_prob": 0.0081543680280447,
+      "words": [
+        {
+          "word": " No",
+          "start": 134.92,
+          "end": 135.42,
+          "probability": 0.9887352585792542
+        },
+        {
+          "word": " more",
+          "start": 135.42,
+          "end": 135.72,
+          "probability": 0.9989250302314758
+        },
+        {
+          "word": " chasing",
+          "start": 135.72,
+          "end": 136.14,
+          "probability": 0.0922030508518219
+        },
+        {
+          "word": " what",
+          "start": 136.14,
+          "end": 136.62,
+          "probability": 0.9755404591560364
+        },
+        {
+          "word": " I",
+          "start": 136.62,
+          "end": 138.08,
+          "probability": 0.9971230626106262
+        },
+        {
+          "word": " hold",
+          "start": 138.08,
+          "end": 139.18,
+          "probability": 0.5257558226585388
+        },
+        {
+          "word": " I",
+          "start": 139.18,
+          "end": 139.86,
+          "probability": 0.9724321365356445
+        },
+        {
+          "word": " act",
+          "start": 139.86,
+          "end": 140.06,
+          "probability": 0.997057318687439
+        },
+        {
+          "word": " with",
+          "start": 140.06,
+          "end": 140.34,
+          "probability": 0.996209979057312
+        },
+        {
+          "word": " hard",
+          "start": 140.34,
+          "end": 140.62,
+          "probability": 0.05521831661462784
+        },
+        {
+          "word": " release",
+          "start": 140.62,
+          "end": 141.14,
+          "probability": 0.6475546360015869
+        },
+        {
+          "word": " control",
+          "start": 141.14,
+          "end": 141.72,
+          "probability": 0.8871431350708008
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "seek": 14408,
+      "start": 144.08,
+      "end": 150.88000000000002,
+      "text": " Free the entangle, feel the flow What I am I've always known",
+      "tokens": [
+        50364,
+        11551,
+        264,
+        948,
+        7846,
+        11,
+        841,
+        264,
+        3095,
+        708,
+        286,
+        669,
+        286,
+        600,
+        1009,
+        2570,
+        50704
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.1835917195966167,
+      "compression_ratio": 1.443661971830986,
+      "no_speech_prob": 0.012127740308642387,
+      "words": [
+        {
+          "word": " Free",
+          "start": 144.08,
+          "end": 144.44,
+          "probability": 0.0493825264275074
+        },
+        {
+          "word": " the",
+          "start": 144.44,
+          "end": 144.84,
+          "probability": 0.946790337562561
+        },
+        {
+          "word": " entangle,",
+          "start": 144.84,
+          "end": 145.42,
+          "probability": 0.6104298532009125
+        },
+        {
+          "word": " feel",
+          "start": 145.42,
+          "end": 145.78,
+          "probability": 0.854989230632782
+        },
+        {
+          "word": " the",
+          "start": 145.78,
+          "end": 146.18,
+          "probability": 0.9972021579742432
+        },
+        {
+          "word": " flow",
+          "start": 146.18,
+          "end": 146.94,
+          "probability": 0.9686517119407654
+        },
+        {
+          "word": " What",
+          "start": 146.94,
+          "end": 149.14,
+          "probability": 0.5097646713256836
+        },
+        {
+          "word": " I",
+          "start": 149.14,
+          "end": 149.66,
+          "probability": 0.986228346824646
+        },
+        {
+          "word": " am",
+          "start": 149.66,
+          "end": 149.88,
+          "probability": 0.9921156764030457
+        },
+        {
+          "word": " I've",
+          "start": 149.88,
+          "end": 150.3,
+          "probability": 0.6912706643342972
+        },
+        {
+          "word": " always",
+          "start": 150.3,
+          "end": 150.74,
+          "probability": 0.9925691485404968
+        },
+        {
+          "word": " known",
+          "start": 150.74,
+          "end": 151.15,
+          "probability": 0.9416306614875793
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "seek": 14408,
+      "start": 153.06,
+      "end": 160.0,
+      "text": " Do the work and let it be I am action, I am free",
+      "tokens": [
+        50832,
+        1144,
+        264,
+        589,
+        293,
+        718,
+        309,
+        312,
+        286,
+        669,
+        3069,
+        11,
+        286,
+        669,
+        1737,
+        51160
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.1835917195966167,
+      "compression_ratio": 1.443661971830986,
+      "no_speech_prob": 0.012127740308642387,
+      "words": [
+        {
+          "word": " Do",
+          "start": 153.06,
+          "end": 153.88,
+          "probability": 0.6509992480278015
+        },
+        {
+          "word": " the",
+          "start": 153.88,
+          "end": 154.28,
+          "probability": 0.9935575127601624
+        },
+        {
+          "word": " work",
+          "start": 154.28,
+          "end": 154.46,
+          "probability": 0.5328011512756348
+        },
+        {
+          "word": " and",
+          "start": 154.46,
+          "end": 154.74,
+          "probability": 0.29702502489089966
+        },
+        {
+          "word": " let",
+          "start": 154.74,
+          "end": 155.06,
+          "probability": 0.9948868155479431
+        },
+        {
+          "word": " it",
+          "start": 155.06,
+          "end": 155.46,
+          "probability": 0.9951203465461731
+        },
+        {
+          "word": " be",
+          "start": 155.46,
+          "end": 157.7,
+          "probability": 0.9940723776817322
+        },
+        {
+          "word": " I",
+          "start": 157.7,
+          "end": 158.48,
+          "probability": 0.9556096196174622
+        },
+        {
+          "word": " am",
+          "start": 158.48,
+          "end": 158.86,
+          "probability": 0.9675033092498779
+        },
+        {
+          "word": " action,",
+          "start": 158.86,
+          "end": 159.24,
+          "probability": 0.9560826420783997
+        },
+        {
+          "word": " I",
+          "start": 159.24,
+          "end": 159.66,
+          "probability": 0.9943252205848694
+        },
+        {
+          "word": " am",
+          "start": 159.66,
+          "end": 159.98,
+          "probability": 0.9957290291786194
+        },
+        {
+          "word": " free",
+          "start": 159.98,
+          "end": 160.39,
+          "probability": 0.9918580651283264
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "seek": 14408,
+      "start": 163.02,
+      "end": 167.92,
+      "text": " Who decides? I decide What you hold? I release",
+      "tokens": [
+        51336,
+        2102,
+        14898,
+        30,
+        286,
+        4536,
+        708,
+        291,
+        1797,
+        30,
+        286,
+        4374,
+        51568
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.1835917195966167,
+      "compression_ratio": 1.443661971830986,
+      "no_speech_prob": 0.012127740308642387,
+      "words": [
+        {
+          "word": " Who",
+          "start": 163.02,
+          "end": 163.84,
+          "probability": 0.8813028335571289
+        },
+        {
+          "word": " decides?",
+          "start": 163.84,
+          "end": 164.48,
+          "probability": 0.9524067044258118
+        },
+        {
+          "word": " I",
+          "start": 164.72,
+          "end": 165.02,
+          "probability": 0.8707323670387268
+        },
+        {
+          "word": " decide",
+          "start": 165.02,
+          "end": 165.66,
+          "probability": 0.996275782585144
+        },
+        {
+          "word": " What",
+          "start": 165.66,
+          "end": 166.12,
+          "probability": 0.4903237521648407
+        },
+        {
+          "word": " you",
+          "start": 166.12,
+          "end": 166.4,
+          "probability": 0.9737533926963806
+        },
+        {
+          "word": " hold?",
+          "start": 166.4,
+          "end": 166.72,
+          "probability": 0.9907427430152893
+        },
+        {
+          "word": " I",
+          "start": 167.02,
+          "end": 167.38,
+          "probability": 0.9978463649749756
+        },
+        {
+          "word": " release",
+          "start": 167.38,
+          "end": 167.92,
+          "probability": 0.994347870349884
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "seek": 14408,
+      "start": 167.92,
+      "end": 172.8,
+      "text": " Where you go? Our eyes What you choose? New life",
+      "tokens": [
+        51568,
+        2305,
+        291,
+        352,
+        30,
+        2621,
+        2575,
+        708,
+        291,
+        2826,
+        30,
+        1873,
+        993,
+        51780
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.1835917195966167,
+      "compression_ratio": 1.443661971830986,
+      "no_speech_prob": 0.012127740308642387,
+      "words": [
+        {
+          "word": " Where",
+          "start": 167.92,
+          "end": 168.42,
+          "probability": 0.9605768322944641
+        },
+        {
+          "word": " you",
+          "start": 168.42,
+          "end": 168.72,
+          "probability": 0.9962902069091797
+        },
+        {
+          "word": " go?",
+          "start": 168.72,
+          "end": 169.06,
+          "probability": 0.9668790698051453
+        },
+        {
+          "word": " Our",
+          "start": 169.48,
+          "end": 169.76,
+          "probability": 0.42730578780174255
+        },
+        {
+          "word": " eyes",
+          "start": 169.76,
+          "end": 170.32,
+          "probability": 0.3247678577899933
+        },
+        {
+          "word": " What",
+          "start": 170.32,
+          "end": 170.74,
+          "probability": 0.9529660940170288
+        },
+        {
+          "word": " you",
+          "start": 170.74,
+          "end": 170.96,
+          "probability": 0.9863079190254211
+        },
+        {
+          "word": " choose?",
+          "start": 170.96,
+          "end": 171.4,
+          "probability": 0.9886738657951355
+        },
+        {
+          "word": " New",
+          "start": 171.82,
+          "end": 172.02,
+          "probability": 0.9450873136520386
+        },
+        {
+          "word": " life",
+          "start": 172.02,
+          "end": 172.8,
+          "probability": 0.9259656667709351
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "seek": 17280,
+      "start": 173.66000000000003,
+      "end": 178.36,
+      "text": " Even on, step in the light Even when it feels not right",
+      "tokens": [
+        50412,
+        2754,
+        322,
+        11,
+        1823,
+        294,
+        264,
+        1442,
+        2754,
+        562,
+        309,
+        3417,
+        406,
+        558,
+        50640
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.137174463983792,
+      "compression_ratio": 1.4875,
+      "no_speech_prob": 0.01846863143146038,
+      "words": [
+        {
+          "word": " Even",
+          "start": 173.66000000000003,
+          "end": 174.3,
+          "probability": 0.14991891384124756
+        },
+        {
+          "word": " on,",
+          "start": 174.3,
+          "end": 174.88,
+          "probability": 0.4023195207118988
+        },
+        {
+          "word": " step",
+          "start": 174.98,
+          "end": 175.18,
+          "probability": 0.38718298077583313
+        },
+        {
+          "word": " in",
+          "start": 175.18,
+          "end": 175.4,
+          "probability": 0.9562163949012756
+        },
+        {
+          "word": " the",
+          "start": 175.4,
+          "end": 175.62,
+          "probability": 0.9933079481124878
+        },
+        {
+          "word": " light",
+          "start": 175.62,
+          "end": 176.0,
+          "probability": 0.9773438572883606
+        },
+        {
+          "word": " Even",
+          "start": 176.0,
+          "end": 176.62,
+          "probability": 0.6254928708076477
+        },
+        {
+          "word": " when",
+          "start": 176.62,
+          "end": 176.98,
+          "probability": 0.9901873469352722
+        },
+        {
+          "word": " it",
+          "start": 176.98,
+          "end": 177.28,
+          "probability": 0.9833932518959045
+        },
+        {
+          "word": " feels",
+          "start": 177.28,
+          "end": 177.52,
+          "probability": 0.9837136268615723
+        },
+        {
+          "word": " not",
+          "start": 177.52,
+          "end": 177.9,
+          "probability": 0.9759534597396851
+        },
+        {
+          "word": " right",
+          "start": 177.9,
+          "end": 178.36,
+          "probability": 0.9992541670799255
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "seek": 17280,
+      "start": 178.36,
+      "end": 182.8,
+      "text": " Walk the fire just the way That's the price we choose to pay",
+      "tokens": [
+        50640,
+        10818,
+        264,
+        2610,
+        445,
+        264,
+        636,
+        663,
+        311,
+        264,
+        3218,
+        321,
+        2826,
+        281,
+        1689,
+        50872
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.137174463983792,
+      "compression_ratio": 1.4875,
+      "no_speech_prob": 0.01846863143146038,
+      "words": [
+        {
+          "word": " Walk",
+          "start": 178.36,
+          "end": 178.78,
+          "probability": 0.8228268027305603
+        },
+        {
+          "word": " the",
+          "start": 178.78,
+          "end": 179.08,
+          "probability": 0.9707943797111511
+        },
+        {
+          "word": " fire",
+          "start": 179.08,
+          "end": 179.44,
+          "probability": 0.9898119568824768
+        },
+        {
+          "word": " just",
+          "start": 179.44,
+          "end": 179.92,
+          "probability": 0.7271929979324341
+        },
+        {
+          "word": " the",
+          "start": 179.92,
+          "end": 180.24,
+          "probability": 0.942757785320282
+        },
+        {
+          "word": " way",
+          "start": 180.24,
+          "end": 180.56,
+          "probability": 0.9990376234054565
+        },
+        {
+          "word": " That's",
+          "start": 180.56,
+          "end": 181.2,
+          "probability": 0.9520654678344727
+        },
+        {
+          "word": " the",
+          "start": 181.2,
+          "end": 181.34,
+          "probability": 0.9959686994552612
+        },
+        {
+          "word": " price",
+          "start": 181.34,
+          "end": 181.58,
+          "probability": 0.9980271458625793
+        },
+        {
+          "word": " we",
+          "start": 181.58,
+          "end": 181.86,
+          "probability": 0.9763016104698181
+        },
+        {
+          "word": " choose",
+          "start": 181.86,
+          "end": 182.16,
+          "probability": 0.9794799089431763
+        },
+        {
+          "word": " to",
+          "start": 182.16,
+          "end": 182.56,
+          "probability": 0.9972233772277832
+        },
+        {
+          "word": " pay",
+          "start": 182.56,
+          "end": 182.8,
+          "probability": 0.9832139015197754
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "seek": 17280,
+      "start": 182.8,
+      "end": 187.56,
+      "text": " Do your work and let it go You don't own the seeds you sow",
+      "tokens": [
+        50872,
+        1144,
+        428,
+        589,
+        293,
+        718,
+        309,
+        352,
+        509,
+        500,
+        380,
+        1065,
+        264,
+        9203,
+        291,
+        19766,
+        51104
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.137174463983792,
+      "compression_ratio": 1.4875,
+      "no_speech_prob": 0.01846863143146038,
+      "words": [
+        {
+          "word": " Do",
+          "start": 182.8,
+          "end": 183.38,
+          "probability": 0.9667885899543762
+        },
+        {
+          "word": " your",
+          "start": 183.38,
+          "end": 183.68,
+          "probability": 0.9569327235221863
+        },
+        {
+          "word": " work",
+          "start": 183.68,
+          "end": 183.92,
+          "probability": 0.9963051080703735
+        },
+        {
+          "word": " and",
+          "start": 183.92,
+          "end": 184.14,
+          "probability": 0.9777796268463135
+        },
+        {
+          "word": " let",
+          "start": 184.14,
+          "end": 184.52,
+          "probability": 0.9975155591964722
+        },
+        {
+          "word": " it",
+          "start": 184.52,
+          "end": 184.88,
+          "probability": 0.9948239326477051
+        },
+        {
+          "word": " go",
+          "start": 184.88,
+          "end": 185.2,
+          "probability": 0.9979220032691956
+        },
+        {
+          "word": " You",
+          "start": 185.2,
+          "end": 185.7,
+          "probability": 0.9757513999938965
+        },
+        {
+          "word": " don't",
+          "start": 185.7,
+          "end": 186.0,
+          "probability": 0.9885963201522827
+        },
+        {
+          "word": " own",
+          "start": 186.0,
+          "end": 186.36,
+          "probability": 0.9041691422462463
+        },
+        {
+          "word": " the",
+          "start": 186.36,
+          "end": 186.58,
+          "probability": 0.9568476676940918
+        },
+        {
+          "word": " seeds",
+          "start": 186.58,
+          "end": 186.8,
+          "probability": 0.5859835743904114
+        },
+        {
+          "word": " you",
+          "start": 186.8,
+          "end": 187.14,
+          "probability": 0.9746390581130981
+        },
+        {
+          "word": " sow",
+          "start": 187.14,
+          "end": 187.56,
+          "probability": 0.9968121647834778
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "seek": 17280,
+      "start": 187.56,
+      "end": 192.08,
+      "text": " Move with love, don't control That's the way to free your soul",
+      "tokens": [
+        51104,
+        10475,
+        365,
+        959,
+        11,
+        500,
+        380,
+        1969,
+        663,
+        311,
+        264,
+        636,
+        281,
+        1737,
+        428,
+        5133,
+        51328
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.137174463983792,
+      "compression_ratio": 1.4875,
+      "no_speech_prob": 0.01846863143146038,
+      "words": [
+        {
+          "word": " Move",
+          "start": 187.56,
+          "end": 188.08,
+          "probability": 0.9173661470413208
+        },
+        {
+          "word": " with",
+          "start": 188.08,
+          "end": 188.36,
+          "probability": 0.8667468428611755
+        },
+        {
+          "word": " love,",
+          "start": 188.36,
+          "end": 188.64,
+          "probability": 0.980509877204895
+        },
+        {
+          "word": " don't",
+          "start": 188.9,
+          "end": 189.18,
+          "probability": 0.996063232421875
+        },
+        {
+          "word": " control",
+          "start": 189.18,
+          "end": 189.78,
+          "probability": 0.9924874305725098
+        },
+        {
+          "word": " That's",
+          "start": 189.78,
+          "end": 190.4,
+          "probability": 0.9751169383525848
+        },
+        {
+          "word": " the",
+          "start": 190.4,
+          "end": 190.58,
+          "probability": 0.9934951663017273
+        },
+        {
+          "word": " way",
+          "start": 190.58,
+          "end": 190.82,
+          "probability": 0.9992998838424683
+        },
+        {
+          "word": " to",
+          "start": 190.82,
+          "end": 191.1,
+          "probability": 0.9966267347335815
+        },
+        {
+          "word": " free",
+          "start": 191.1,
+          "end": 191.48,
+          "probability": 0.9959926009178162
+        },
+        {
+          "word": " your",
+          "start": 191.48,
+          "end": 191.9,
+          "probability": 0.8773795962333679
+        },
+        {
+          "word": " soul",
+          "start": 191.9,
+          "end": 192.22,
+          "probability": 0.9938809871673584
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "seek": 19222,
+      "start": 192.22,
+      "end": 199.62,
+      "text": " Oh oh oh oh oh oh oh oh Oh oh oh oh oh oh oh",
+      "tokens": [
+        50364,
+        876,
+        1954,
+        1954,
+        1954,
+        1954,
+        1954,
+        1954,
+        1954,
+        876,
+        1954,
+        1954,
+        1954,
+        1954,
+        1954,
+        1954,
+        50728
+      ],
+      "temperature": 0.2,
+      "avg_logprob": -0.2684987150592568,
+      "compression_ratio": 2.080357142857143,
+      "no_speech_prob": 0.24063952267169952,
+      "words": [
+        {
+          "word": " Oh",
+          "start": 192.22,
+          "end": 192.86,
+          "probability": 0.0964144766330719
+        },
+        {
+          "word": " oh",
+          "start": 192.86,
+          "end": 192.86,
+          "probability": 0.030487336218357086
+        },
+        {
+          "word": " oh",
+          "start": 192.86,
+          "end": 193.74,
+          "probability": 0.7111210823059082
+        },
+        {
+          "word": " oh",
+          "start": 193.74,
+          "end": 194.42,
+          "probability": 0.5671941637992859
+        },
+        {
+          "word": " oh",
+          "start": 194.42,
+          "end": 195.16,
+          "probability": 0.5269129276275635
+        },
+        {
+          "word": " oh",
+          "start": 195.16,
+          "end": 195.36,
+          "probability": 0.4503367841243744
+        },
+        {
+          "word": " oh",
+          "start": 195.36,
+          "end": 195.48,
+          "probability": 0.3884672522544861
+        },
+        {
+          "word": " oh",
+          "start": 195.48,
+          "end": 195.52,
+          "probability": 0.369951069355011
+        },
+        {
+          "word": " Oh",
+          "start": 195.52,
+          "end": 195.52,
+          "probability": 0.17164157330989838
+        },
+        {
+          "word": " oh",
+          "start": 195.52,
+          "end": 197.68,
+          "probability": 0.7146999835968018
+        },
+        {
+          "word": " oh",
+          "start": 197.68,
+          "end": 198.54,
+          "probability": 0.9359424710273743
+        },
+        {
+          "word": " oh",
+          "start": 198.54,
+          "end": 198.8,
+          "probability": 0.943516731262207
+        },
+        {
+          "word": " oh",
+          "start": 198.8,
+          "end": 199.36,
+          "probability": 0.9356673955917358
+        },
+        {
+          "word": " oh",
+          "start": 199.36,
+          "end": 199.46,
+          "probability": 0.8774579763412476
+        },
+        {
+          "word": " oh",
+          "start": 199.46,
+          "end": 199.62,
+          "probability": 0.6643236875534058
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "seek": 19222,
+      "start": 199.62,
+      "end": 204.26,
+      "text": " Free the entangle, rise above Oh oh oh oh oh oh oh",
+      "tokens": [
+        50728,
+        11551,
+        264,
+        948,
+        7846,
+        11,
+        6272,
+        3673,
+        876,
+        1954,
+        1954,
+        1954,
+        1954,
+        1954,
+        1954,
+        50964
+      ],
+      "temperature": 0.2,
+      "avg_logprob": -0.2684987150592568,
+      "compression_ratio": 2.080357142857143,
+      "no_speech_prob": 0.24063952267169952,
+      "words": [
+        {
+          "word": " Free",
+          "start": 199.62,
+          "end": 199.9,
+          "probability": 0.21686498820781708
+        },
+        {
+          "word": " the",
+          "start": 199.9,
+          "end": 200.32,
+          "probability": 0.9674926400184631
+        },
+        {
+          "word": " entangle,",
+          "start": 200.32,
+          "end": 200.84,
+          "probability": 0.7323116213083267
+        },
+        {
+          "word": " rise",
+          "start": 200.84,
+          "end": 201.34,
+          "probability": 0.9151740670204163
+        },
+        {
+          "word": " above",
+          "start": 201.34,
+          "end": 201.82,
+          "probability": 0.8764658570289612
+        },
+        {
+          "word": " Oh",
+          "start": 201.82,
+          "end": 203.14,
+          "probability": 0.6771149635314941
+        },
+        {
+          "word": " oh",
+          "start": 203.14,
+          "end": 203.14,
+          "probability": 0.973518431186676
+        },
+        {
+          "word": " oh",
+          "start": 203.14,
+          "end": 203.14,
+          "probability": 0.9816461205482483
+        },
+        {
+          "word": " oh",
+          "start": 203.14,
+          "end": 203.72,
+          "probability": 0.9742850661277771
+        },
+        {
+          "word": " oh",
+          "start": 203.72,
+          "end": 204.14,
+          "probability": 0.9669312238693237
+        },
+        {
+          "word": " oh",
+          "start": 204.14,
+          "end": 204.14,
+          "probability": 0.9384913444519043
+        },
+        {
+          "word": " oh",
+          "start": 204.14,
+          "end": 204.26,
+          "probability": 0.7591645121574402
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "seek": 19222,
+      "start": 204.26,
+      "end": 208.54,
+      "text": " Only action, only love Oh oh oh oh oh oh oh",
+      "tokens": [
+        50964,
+        5686,
+        3069,
+        11,
+        787,
+        959,
+        876,
+        1954,
+        1954,
+        1954,
+        1954,
+        1954,
+        1954,
+        51192
+      ],
+      "temperature": 0.2,
+      "avg_logprob": -0.2684987150592568,
+      "compression_ratio": 2.080357142857143,
+      "no_speech_prob": 0.24063952267169952,
+      "words": [
+        {
+          "word": " Only",
+          "start": 204.26,
+          "end": 204.78,
+          "probability": 0.4550663232803345
+        },
+        {
+          "word": " action,",
+          "start": 204.78,
+          "end": 205.46,
+          "probability": 0.9855533242225647
+        },
+        {
+          "word": " only",
+          "start": 205.46,
+          "end": 206.06,
+          "probability": 0.9937858581542969
+        },
+        {
+          "word": " love",
+          "start": 206.06,
+          "end": 206.5,
+          "probability": 0.9964746832847595
+        },
+        {
+          "word": " Oh",
+          "start": 206.5,
+          "end": 207.54,
+          "probability": 0.9143626689910889
+        },
+        {
+          "word": " oh",
+          "start": 207.54,
+          "end": 207.54,
+          "probability": 0.9974179267883301
+        },
+        {
+          "word": " oh",
+          "start": 207.54,
+          "end": 207.54,
+          "probability": 0.9967142343521118
+        },
+        {
+          "word": " oh",
+          "start": 207.54,
+          "end": 207.8,
+          "probability": 0.9938217401504517
+        },
+        {
+          "word": " oh",
+          "start": 207.8,
+          "end": 208.34,
+          "probability": 0.9857073426246643
+        },
+        {
+          "word": " oh",
+          "start": 208.34,
+          "end": 208.34,
+          "probability": 0.9621875286102295
+        },
+        {
+          "word": " oh",
+          "start": 208.34,
+          "end": 208.54,
+          "probability": 0.8490299582481384
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "seek": 19222,
+      "start": 208.54,
+      "end": 213.12,
+      "text": " No more fearing what will be Oh oh oh oh oh oh",
+      "tokens": [
+        51192,
+        883,
+        544,
+        579,
+        1921,
+        437,
+        486,
+        312,
+        876,
+        1954,
+        1954,
+        1954,
+        1954,
+        1954,
+        51416
+      ],
+      "temperature": 0.2,
+      "avg_logprob": -0.2684987150592568,
+      "compression_ratio": 2.080357142857143,
+      "no_speech_prob": 0.24063952267169952,
+      "words": [
+        {
+          "word": " No",
+          "start": 208.54,
+          "end": 209.12,
+          "probability": 0.13866163790225983
+        },
+        {
+          "word": " more",
+          "start": 209.12,
+          "end": 209.6,
+          "probability": 0.9958642721176147
+        },
+        {
+          "word": " fearing",
+          "start": 209.6,
+          "end": 210.04,
+          "probability": 0.8240354061126709
+        },
+        {
+          "word": " what",
+          "start": 210.04,
+          "end": 210.34,
+          "probability": 0.8891721367835999
+        },
+        {
+          "word": " will",
+          "start": 210.34,
+          "end": 210.8,
+          "probability": 0.907300591468811
+        },
+        {
+          "word": " be",
+          "start": 210.8,
+          "end": 211.24,
+          "probability": 0.9966686367988586
+        },
+        {
+          "word": " Oh",
+          "start": 211.24,
+          "end": 213.1,
+          "probability": 0.8200362324714661
+        },
+        {
+          "word": " oh",
+          "start": 213.1,
+          "end": 213.1,
+          "probability": 0.995786726474762
+        },
+        {
+          "word": " oh",
+          "start": 213.1,
+          "end": 213.1,
+          "probability": 0.9962238073348999
+        },
+        {
+          "word": " oh",
+          "start": 213.1,
+          "end": 213.1,
+          "probability": 0.9890204071998596
+        },
+        {
+          "word": " oh",
+          "start": 213.1,
+          "end": 213.1,
+          "probability": 0.9711253643035889
+        },
+        {
+          "word": " oh",
+          "start": 213.1,
+          "end": 213.12,
+          "probability": 0.9340744614601135
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "seek": 19222,
+      "start": 213.12,
+      "end": 217.7,
+      "text": " I give my all, then I'm free Oh oh oh oh oh oh",
+      "tokens": [
+        51416,
+        286,
+        976,
+        452,
+        439,
+        11,
+        550,
+        286,
+        478,
+        1737,
+        876,
+        1954,
+        1954,
+        1954,
+        1954,
+        1954,
+        51644
+      ],
+      "temperature": 0.2,
+      "avg_logprob": -0.2684987150592568,
+      "compression_ratio": 2.080357142857143,
+      "no_speech_prob": 0.24063952267169952,
+      "words": [
+        {
+          "word": " I",
+          "start": 213.12,
+          "end": 213.54,
+          "probability": 0.17763744294643402
+        },
+        {
+          "word": " give",
+          "start": 213.54,
+          "end": 213.9,
+          "probability": 0.9267686009407043
+        },
+        {
+          "word": " my",
+          "start": 213.9,
+          "end": 214.36,
+          "probability": 0.994422972202301
+        },
+        {
+          "word": " all,",
+          "start": 214.36,
+          "end": 214.74,
+          "probability": 0.9961579442024231
+        },
+        {
+          "word": " then",
+          "start": 214.8,
+          "end": 215.02,
+          "probability": 0.9865266680717468
+        },
+        {
+          "word": " I'm",
+          "start": 215.02,
+          "end": 215.38,
+          "probability": 0.9911867678165436
+        },
+        {
+          "word": " free",
+          "start": 215.38,
+          "end": 215.58,
+          "probability": 0.9978073239326477
+        },
+        {
+          "word": " Oh",
+          "start": 215.58,
+          "end": 216.62,
+          "probability": 0.40319281816482544
+        },
+        {
+          "word": " oh",
+          "start": 216.62,
+          "end": 216.62,
+          "probability": 0.9786983132362366
+        },
+        {
+          "word": " oh",
+          "start": 216.62,
+          "end": 216.62,
+          "probability": 0.9954549074172974
+        },
+        {
+          "word": " oh",
+          "start": 216.62,
+          "end": 216.98,
+          "probability": 0.9905415177345276
+        },
+        {
+          "word": " oh",
+          "start": 216.98,
+          "end": 217.5,
+          "probability": 0.9732100367546082
+        },
+        {
+          "word": " oh",
+          "start": 217.5,
+          "end": 217.7,
+          "probability": 0.8930413722991943
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "seek": 21770,
+      "start": 217.7,
+      "end": 222.56,
+      "text": " Free the entangle, feel the light Everything is turning right",
+      "tokens": [
+        50372,
+        11551,
+        264,
+        948,
+        7846,
+        11,
+        841,
+        264,
+        1442,
+        5471,
+        307,
+        6246,
+        558,
+        50604
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.11973126368089156,
+      "compression_ratio": 1.5980861244019138,
+      "no_speech_prob": 0.07214872539043427,
+      "words": [
+        {
+          "word": " Free",
+          "start": 217.7,
+          "end": 218.28,
+          "probability": 0.0154332984238863
+        },
+        {
+          "word": " the",
+          "start": 218.28,
+          "end": 218.66,
+          "probability": 0.7060558199882507
+        },
+        {
+          "word": " entangle,",
+          "start": 218.66,
+          "end": 219.22,
+          "probability": 0.6703964471817017
+        },
+        {
+          "word": " feel",
+          "start": 219.22,
+          "end": 219.62,
+          "probability": 0.9175415635108948
+        },
+        {
+          "word": " the",
+          "start": 219.62,
+          "end": 220.0,
+          "probability": 0.9972501397132874
+        },
+        {
+          "word": " light",
+          "start": 220.0,
+          "end": 220.24,
+          "probability": 0.831384003162384
+        },
+        {
+          "word": " Everything",
+          "start": 220.24,
+          "end": 221.06,
+          "probability": 0.6469081044197083
+        },
+        {
+          "word": " is",
+          "start": 221.06,
+          "end": 221.66,
+          "probability": 0.9864306449890137
+        },
+        {
+          "word": " turning",
+          "start": 221.66,
+          "end": 222.12,
+          "probability": 0.9810255169868469
+        },
+        {
+          "word": " right",
+          "start": 222.12,
+          "end": 222.56,
+          "probability": 0.9829182624816895
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "seek": 21770,
+      "start": 222.56,
+      "end": 227.24,
+      "text": " I remember, I can see Who I am is always free",
+      "tokens": [
+        50604,
+        286,
+        1604,
+        11,
+        286,
+        393,
+        536,
+        2102,
+        286,
+        669,
+        307,
+        1009,
+        1737,
+        50832
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.11973126368089156,
+      "compression_ratio": 1.5980861244019138,
+      "no_speech_prob": 0.07214872539043427,
+      "words": [
+        {
+          "word": " I",
+          "start": 222.56,
+          "end": 223.1,
+          "probability": 0.8531158566474915
+        },
+        {
+          "word": " remember,",
+          "start": 223.1,
+          "end": 223.86,
+          "probability": 0.9899499416351318
+        },
+        {
+          "word": " I",
+          "start": 223.86,
+          "end": 224.3,
+          "probability": 0.9876537919044495
+        },
+        {
+          "word": " can",
+          "start": 224.3,
+          "end": 224.62,
+          "probability": 0.9678470492362976
+        },
+        {
+          "word": " see",
+          "start": 224.62,
+          "end": 224.86,
+          "probability": 0.9961547255516052
+        },
+        {
+          "word": " Who",
+          "start": 224.86,
+          "end": 225.22,
+          "probability": 0.90596604347229
+        },
+        {
+          "word": " I",
+          "start": 225.22,
+          "end": 225.62,
+          "probability": 0.9834465384483337
+        },
+        {
+          "word": " am",
+          "start": 225.62,
+          "end": 226.0,
+          "probability": 0.9981340765953064
+        },
+        {
+          "word": " is",
+          "start": 226.0,
+          "end": 226.38,
+          "probability": 0.9546332955360413
+        },
+        {
+          "word": " always",
+          "start": 226.38,
+          "end": 226.86,
+          "probability": 0.998210072517395
+        },
+        {
+          "word": " free",
+          "start": 226.86,
+          "end": 227.24,
+          "probability": 0.997380793094635
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "seek": 21770,
+      "start": 227.24,
+      "end": 230.84,
+      "text": " Free the entangle There's a power I don't control",
+      "tokens": [
+        50832,
+        11551,
+        264,
+        948,
+        7846,
+        821,
+        311,
+        257,
+        1347,
+        286,
+        500,
+        380,
+        1969,
+        51024
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.11973126368089156,
+      "compression_ratio": 1.5980861244019138,
+      "no_speech_prob": 0.07214872539043427,
+      "words": [
+        {
+          "word": " Free",
+          "start": 227.24,
+          "end": 227.58,
+          "probability": 0.9097455143928528
+        },
+        {
+          "word": " the",
+          "start": 227.58,
+          "end": 227.92,
+          "probability": 0.9990119934082031
+        },
+        {
+          "word": " entangle",
+          "start": 227.92,
+          "end": 228.5,
+          "probability": 0.9897234737873077
+        },
+        {
+          "word": " There's",
+          "start": 228.5,
+          "end": 229.08,
+          "probability": 0.9517699182033539
+        },
+        {
+          "word": " a",
+          "start": 229.08,
+          "end": 229.26,
+          "probability": 0.9956670999526978
+        },
+        {
+          "word": " power",
+          "start": 229.26,
+          "end": 229.56,
+          "probability": 0.9959660768508911
+        },
+        {
+          "word": " I",
+          "start": 229.56,
+          "end": 229.86,
+          "probability": 0.9728749990463257
+        },
+        {
+          "word": " don't",
+          "start": 229.86,
+          "end": 230.16,
+          "probability": 0.9983809292316437
+        },
+        {
+          "word": " control",
+          "start": 230.16,
+          "end": 230.84,
+          "probability": 0.9983689188957214
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "seek": 21770,
+      "start": 230.84,
+      "end": 235.48,
+      "text": " Beating hard and breathing so Every breath that moves through me",
+      "tokens": [
+        51024,
+        879,
+        990,
+        1152,
+        293,
+        9570,
+        370,
+        2048,
+        6045,
+        300,
+        6067,
+        807,
+        385,
+        51252
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.11973126368089156,
+      "compression_ratio": 1.5980861244019138,
+      "no_speech_prob": 0.07214872539043427,
+      "words": [
+        {
+          "word": " Beating",
+          "start": 230.84,
+          "end": 231.44,
+          "probability": 0.8948719203472137
+        },
+        {
+          "word": " hard",
+          "start": 231.44,
+          "end": 231.76,
+          "probability": 0.44114670157432556
+        },
+        {
+          "word": " and",
+          "start": 231.76,
+          "end": 232.06,
+          "probability": 0.9655888080596924
+        },
+        {
+          "word": " breathing",
+          "start": 232.06,
+          "end": 232.44,
+          "probability": 0.989211916923523
+        },
+        {
+          "word": " so",
+          "start": 232.44,
+          "end": 233.08,
+          "probability": 0.4967489242553711
+        },
+        {
+          "word": " Every",
+          "start": 233.08,
+          "end": 233.72,
+          "probability": 0.857658326625824
+        },
+        {
+          "word": " breath",
+          "start": 233.72,
+          "end": 234.08,
+          "probability": 0.942646861076355
+        },
+        {
+          "word": " that",
+          "start": 234.08,
+          "end": 234.34,
+          "probability": 0.5769280195236206
+        },
+        {
+          "word": " moves",
+          "start": 234.34,
+          "end": 234.6,
+          "probability": 0.9950146079063416
+        },
+        {
+          "word": " through",
+          "start": 234.6,
+          "end": 234.92,
+          "probability": 0.9763244390487671
+        },
+        {
+          "word": " me",
+          "start": 234.92,
+          "end": 235.48,
+          "probability": 0.9991747736930847
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "seek": 21770,
+      "start": 235.48,
+      "end": 239.88,
+      "text": " Silent force I cannot see If I try to run this life",
+      "tokens": [
+        51252,
+        40862,
+        3464,
+        286,
+        2644,
+        536,
+        759,
+        286,
+        853,
+        281,
+        1190,
+        341,
+        993,
+        51484
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.11973126368089156,
+      "compression_ratio": 1.5980861244019138,
+      "no_speech_prob": 0.07214872539043427,
+      "words": [
+        {
+          "word": " Silent",
+          "start": 235.48,
+          "end": 236.04,
+          "probability": 0.9459462761878967
+        },
+        {
+          "word": " force",
+          "start": 236.04,
+          "end": 236.4,
+          "probability": 0.7875912189483643
+        },
+        {
+          "word": " I",
+          "start": 236.4,
+          "end": 236.78,
+          "probability": 0.8787634372711182
+        },
+        {
+          "word": " cannot",
+          "start": 236.78,
+          "end": 237.12,
+          "probability": 0.9360188245773315
+        },
+        {
+          "word": " see",
+          "start": 237.12,
+          "end": 237.5,
+          "probability": 0.9951658248901367
+        },
+        {
+          "word": " If",
+          "start": 237.5,
+          "end": 238.16,
+          "probability": 0.9728165864944458
+        },
+        {
+          "word": " I",
+          "start": 238.16,
+          "end": 238.46,
+          "probability": 0.9941898584365845
+        },
+        {
+          "word": " try",
+          "start": 238.46,
+          "end": 238.74,
+          "probability": 0.5723969340324402
+        },
+        {
+          "word": " to",
+          "start": 238.74,
+          "end": 239.06,
+          "probability": 0.9958328604698181
+        },
+        {
+          "word": " run",
+          "start": 239.06,
+          "end": 239.26,
+          "probability": 0.9987608194351196
+        },
+        {
+          "word": " this",
+          "start": 239.26,
+          "end": 239.62,
+          "probability": 0.9940593242645264
+        },
+        {
+          "word": " life",
+          "start": 239.62,
+          "end": 239.88,
+          "probability": 0.992363691329956
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "seek": 21770,
+      "start": 239.88,
+      "end": 244.54,
+      "text": " I'll be gone in just one night So I trust what moves inside",
+      "tokens": [
+        51484,
+        286,
+        603,
+        312,
+        2780,
+        294,
+        445,
+        472,
+        1818,
+        407,
+        286,
+        3361,
+        437,
+        6067,
+        1854,
+        51716
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.11973126368089156,
+      "compression_ratio": 1.5980861244019138,
+      "no_speech_prob": 0.07214872539043427,
+      "words": [
+        {
+          "word": " I'll",
+          "start": 239.88,
+          "end": 240.6,
+          "probability": 0.8343404531478882
+        },
+        {
+          "word": " be",
+          "start": 240.6,
+          "end": 240.84,
+          "probability": 0.997501790523529
+        },
+        {
+          "word": " gone",
+          "start": 240.84,
+          "end": 241.08,
+          "probability": 0.995337724685669
+        },
+        {
+          "word": " in",
+          "start": 241.08,
+          "end": 241.3,
+          "probability": 0.9890444278717041
+        },
+        {
+          "word": " just",
+          "start": 241.3,
+          "end": 241.6,
+          "probability": 0.9949624538421631
+        },
+        {
+          "word": " one",
+          "start": 241.6,
+          "end": 241.92,
+          "probability": 0.990879237651825
+        },
+        {
+          "word": " night",
+          "start": 241.92,
+          "end": 242.18,
+          "probability": 0.992077648639679
+        },
+        {
+          "word": " So",
+          "start": 242.18,
+          "end": 242.8,
+          "probability": 0.9816994667053223
+        },
+        {
+          "word": " I",
+          "start": 242.8,
+          "end": 243.08,
+          "probability": 0.9738842844963074
+        },
+        {
+          "word": " trust",
+          "start": 243.08,
+          "end": 243.4,
+          "probability": 0.9779574275016785
+        },
+        {
+          "word": " what",
+          "start": 243.4,
+          "end": 243.72,
+          "probability": 0.9559062719345093
+        },
+        {
+          "word": " moves",
+          "start": 243.72,
+          "end": 243.92,
+          "probability": 0.8653352856636047
+        },
+        {
+          "word": " inside",
+          "start": 243.92,
+          "end": 244.54,
+          "probability": 0.9937158226966858
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "seek": 24454,
+      "start": 244.54,
+      "end": 248.06,
+      "text": " Let it flow, I let it guide What's the mind?",
+      "tokens": [
+        50372,
+        961,
+        309,
+        3095,
+        11,
+        286,
+        718,
+        309,
+        5934,
+        708,
+        311,
+        264,
+        1575,
+        30,
+        50552
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.11318294600685044,
+      "compression_ratio": 1.90625,
+      "no_speech_prob": 0.23559601604938507,
+      "words": [
+        {
+          "word": " Let",
+          "start": 244.54,
+          "end": 245.08,
+          "probability": 0.14955975115299225
+        },
+        {
+          "word": " it",
+          "start": 245.08,
+          "end": 245.46,
+          "probability": 0.8741329312324524
+        },
+        {
+          "word": " flow,",
+          "start": 245.46,
+          "end": 245.66,
+          "probability": 0.6075195670127869
+        },
+        {
+          "word": " I",
+          "start": 245.66,
+          "end": 246.0,
+          "probability": 0.729715883731842
+        },
+        {
+          "word": " let",
+          "start": 246.0,
+          "end": 246.24,
+          "probability": 0.922682523727417
+        },
+        {
+          "word": " it",
+          "start": 246.24,
+          "end": 246.6,
+          "probability": 0.9918270111083984
+        },
+        {
+          "word": " guide",
+          "start": 246.6,
+          "end": 246.92,
+          "probability": 0.635831356048584
+        },
+        {
+          "word": " What's",
+          "start": 246.92,
+          "end": 247.36,
+          "probability": 0.8130127191543579
+        },
+        {
+          "word": " the",
+          "start": 247.36,
+          "end": 247.72,
+          "probability": 0.9851105213165283
+        },
+        {
+          "word": " mind?",
+          "start": 247.72,
+          "end": 248.06,
+          "probability": 0.954905092716217
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "seek": 24454,
+      "start": 248.46,
+      "end": 250.24,
+      "text": " Just the way What's beneath?",
+      "tokens": [
+        50552,
+        1449,
+        264,
+        636,
+        708,
+        311,
+        17149,
+        30,
+        50660
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.11318294600685044,
+      "compression_ratio": 1.90625,
+      "no_speech_prob": 0.23559601604938507,
+      "words": [
+        {
+          "word": " Just",
+          "start": 248.46,
+          "end": 248.66,
+          "probability": 0.54780113697052
+        },
+        {
+          "word": " the",
+          "start": 248.66,
+          "end": 248.9,
+          "probability": 0.7440711855888367
+        },
+        {
+          "word": " way",
+          "start": 248.9,
+          "end": 249.16,
+          "probability": 0.9298549294471741
+        },
+        {
+          "word": " What's",
+          "start": 249.16,
+          "end": 249.76,
+          "probability": 0.895635575056076
+        },
+        {
+          "word": " beneath?",
+          "start": 249.76,
+          "end": 250.24,
+          "probability": 0.9873384237289429
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "seek": 24454,
+      "start": 250.64,
+      "end": 252.64,
+      "text": " What we are What's the truth?",
+      "tokens": [
+        50660,
+        708,
+        321,
+        366,
+        708,
+        311,
+        264,
+        3494,
+        30,
+        50776
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.11318294600685044,
+      "compression_ratio": 1.90625,
+      "no_speech_prob": 0.23559601604938507,
+      "words": [
+        {
+          "word": " What",
+          "start": 250.64,
+          "end": 250.86,
+          "probability": 0.9764326214790344
+        },
+        {
+          "word": " we",
+          "start": 250.86,
+          "end": 251.18,
+          "probability": 0.9938408136367798
+        },
+        {
+          "word": " are",
+          "start": 251.18,
+          "end": 251.46,
+          "probability": 0.996846616268158
+        },
+        {
+          "word": " What's",
+          "start": 251.46,
+          "end": 252.04,
+          "probability": 0.8420260548591614
+        },
+        {
+          "word": " the",
+          "start": 252.04,
+          "end": 252.3,
+          "probability": 0.997234046459198
+        },
+        {
+          "word": " truth?",
+          "start": 252.3,
+          "end": 252.64,
+          "probability": 0.9681186676025391
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "seek": 24454,
+      "start": 252.98,
+      "end": 254.78,
+      "text": " We are free What's within?",
+      "tokens": [
+        50776,
+        492,
+        366,
+        1737,
+        708,
+        311,
+        1951,
+        30,
+        50872
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.11318294600685044,
+      "compression_ratio": 1.90625,
+      "no_speech_prob": 0.23559601604938507,
+      "words": [
+        {
+          "word": " We",
+          "start": 252.98,
+          "end": 253.16,
+          "probability": 0.9923055768013
+        },
+        {
+          "word": " are",
+          "start": 253.16,
+          "end": 253.44,
+          "probability": 0.993281364440918
+        },
+        {
+          "word": " free",
+          "start": 253.44,
+          "end": 253.78,
+          "probability": 0.9682514071464539
+        },
+        {
+          "word": " What's",
+          "start": 253.78,
+          "end": 254.44,
+          "probability": 0.9490322470664978
+        },
+        {
+          "word": " within?",
+          "start": 254.44,
+          "end": 254.78,
+          "probability": 0.9823664426803589
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "seek": 24454,
+      "start": 256.7,
+      "end": 259.56,
+      "text": " Infinity Oh oh oh oh oh oh oh oh",
+      "tokens": [
+        50872,
+        34762,
+        876,
+        1954,
+        1954,
+        1954,
+        1954,
+        1954,
+        1954,
+        1954,
+        51104
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.11318294600685044,
+      "compression_ratio": 1.90625,
+      "no_speech_prob": 0.23559601604938507,
+      "words": [
+        {
+          "word": " Infinity",
+          "start": 256.7,
+          "end": 256.8,
+          "probability": 0.8414744138717651
+        },
+        {
+          "word": " Oh",
+          "start": 256.8,
+          "end": 257.32,
+          "probability": 0.05521203577518463
+        },
+        {
+          "word": " oh",
+          "start": 257.32,
+          "end": 257.5,
+          "probability": 0.2163044810295105
+        },
+        {
+          "word": " oh",
+          "start": 257.5,
+          "end": 259.1,
+          "probability": 0.8083367347717285
+        },
+        {
+          "word": " oh",
+          "start": 259.1,
+          "end": 259.1,
+          "probability": 0.624038815498352
+        },
+        {
+          "word": " oh",
+          "start": 259.1,
+          "end": 259.5,
+          "probability": 0.5499616265296936
+        },
+        {
+          "word": " oh",
+          "start": 259.5,
+          "end": 259.52,
+          "probability": 0.43595170974731445
+        },
+        {
+          "word": " oh",
+          "start": 259.52,
+          "end": 259.56,
+          "probability": 0.22965270280838013
+        },
+        {
+          "word": " oh",
+          "start": 259.56,
+          "end": 259.56,
+          "probability": 0.13999652862548828
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "seek": 24454,
+      "start": 259.56,
+      "end": 263.88,
+      "text": " Beyond the senses I can see Oh oh oh oh oh oh oh",
+      "tokens": [
+        51104,
+        19707,
+        264,
+        17057,
+        286,
+        393,
+        536,
+        876,
+        1954,
+        1954,
+        1954,
+        1954,
+        1954,
+        1954,
+        51336
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.11318294600685044,
+      "compression_ratio": 1.90625,
+      "no_speech_prob": 0.23559601604938507,
+      "words": [
+        {
+          "word": " Beyond",
+          "start": 259.56,
+          "end": 259.92,
+          "probability": 0.6314773559570312
+        },
+        {
+          "word": " the",
+          "start": 259.92,
+          "end": 260.4,
+          "probability": 0.9915459752082825
+        },
+        {
+          "word": " senses",
+          "start": 260.4,
+          "end": 260.82,
+          "probability": 0.9914976954460144
+        },
+        {
+          "word": " I",
+          "start": 260.82,
+          "end": 261.26,
+          "probability": 0.8834296464920044
+        },
+        {
+          "word": " can",
+          "start": 261.26,
+          "end": 261.54,
+          "probability": 0.7288417220115662
+        },
+        {
+          "word": " see",
+          "start": 261.54,
+          "end": 261.7,
+          "probability": 0.9928863644599915
+        },
+        {
+          "word": " Oh",
+          "start": 261.7,
+          "end": 262.56,
+          "probability": 0.9020965695381165
+        },
+        {
+          "word": " oh",
+          "start": 262.56,
+          "end": 262.58,
+          "probability": 0.9933597445487976
+        },
+        {
+          "word": " oh",
+          "start": 262.58,
+          "end": 262.82,
+          "probability": 0.9956303834915161
+        },
+        {
+          "word": " oh",
+          "start": 262.82,
+          "end": 263.2,
+          "probability": 0.9933426976203918
+        },
+        {
+          "word": " oh",
+          "start": 263.2,
+          "end": 263.48,
+          "probability": 0.9902060627937317
+        },
+        {
+          "word": " oh",
+          "start": 263.48,
+          "end": 263.7,
+          "probability": 0.9791156053543091
+        },
+        {
+          "word": " oh",
+          "start": 263.7,
+          "end": 263.88,
+          "probability": 0.8802849054336548
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "seek": 24454,
+      "start": 263.88,
+      "end": 268.36,
+      "text": " There's an endless part of me Oh oh oh oh oh oh",
+      "tokens": [
+        51336,
+        821,
+        311,
+        364,
+        16144,
+        644,
+        295,
+        385,
+        876,
+        1954,
+        1954,
+        1954,
+        1954,
+        1954,
+        51568
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.11318294600685044,
+      "compression_ratio": 1.90625,
+      "no_speech_prob": 0.23559601604938507,
+      "words": [
+        {
+          "word": " There's",
+          "start": 263.88,
+          "end": 264.84,
+          "probability": 0.7734700739383698
+        },
+        {
+          "word": " an",
+          "start": 264.84,
+          "end": 265.1,
+          "probability": 0.991793692111969
+        },
+        {
+          "word": " endless",
+          "start": 265.1,
+          "end": 265.4,
+          "probability": 0.9378148913383484
+        },
+        {
+          "word": " part",
+          "start": 265.4,
+          "end": 265.88,
+          "probability": 0.9696087837219238
+        },
+        {
+          "word": " of",
+          "start": 265.88,
+          "end": 266.18,
+          "probability": 0.9983205199241638
+        },
+        {
+          "word": " me",
+          "start": 266.18,
+          "end": 266.48,
+          "probability": 0.998805046081543
+        },
+        {
+          "word": " Oh",
+          "start": 266.48,
+          "end": 267.46,
+          "probability": 0.9516281485557556
+        },
+        {
+          "word": " oh",
+          "start": 267.46,
+          "end": 267.46,
+          "probability": 0.9970314502716064
+        },
+        {
+          "word": " oh",
+          "start": 267.46,
+          "end": 267.46,
+          "probability": 0.9974368214607239
+        },
+        {
+          "word": " oh",
+          "start": 267.46,
+          "end": 267.96,
+          "probability": 0.9952245950698853
+        },
+        {
+          "word": " oh",
+          "start": 267.96,
+          "end": 267.98,
+          "probability": 0.9866381883621216
+        },
+        {
+          "word": " oh",
+          "start": 267.98,
+          "end": 268.36,
+          "probability": 0.9448359608650208
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "seek": 24454,
+      "start": 268.36,
+      "end": 273.02,
+      "text": " Not the body, not the mind Oh oh oh oh oh oh",
+      "tokens": [
+        51568,
+        1726,
+        264,
+        1772,
+        11,
+        406,
+        264,
+        1575,
+        876,
+        1954,
+        1954,
+        1954,
+        1954,
+        1954,
+        51796
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.11318294600685044,
+      "compression_ratio": 1.90625,
+      "no_speech_prob": 0.23559601604938507,
+      "words": [
+        {
+          "word": " Not",
+          "start": 268.36,
+          "end": 268.94,
+          "probability": 0.11653868854045868
+        },
+        {
+          "word": " the",
+          "start": 268.94,
+          "end": 269.4,
+          "probability": 0.9936221241950989
+        },
+        {
+          "word": " body,",
+          "start": 269.4,
+          "end": 269.98,
+          "probability": 0.99765944480896
+        },
+        {
+          "word": " not",
+          "start": 270.04,
+          "end": 270.4,
+          "probability": 0.9900590777397156
+        },
+        {
+          "word": " the",
+          "start": 270.4,
+          "end": 270.78,
+          "probability": 0.9969039559364319
+        },
+        {
+          "word": " mind",
+          "start": 270.78,
+          "end": 271.22,
+          "probability": 0.998553454875946
+        },
+        {
+          "word": " Oh",
+          "start": 271.22,
+          "end": 272.22,
+          "probability": 0.9535409808158875
+        },
+        {
+          "word": " oh",
+          "start": 272.22,
+          "end": 272.22,
+          "probability": 0.9970677495002747
+        },
+        {
+          "word": " oh",
+          "start": 272.22,
+          "end": 272.38,
+          "probability": 0.9971022009849548
+        },
+        {
+          "word": " oh",
+          "start": 272.38,
+          "end": 272.44,
+          "probability": 0.9962259531021118
+        },
+        {
+          "word": " oh",
+          "start": 272.44,
+          "end": 272.92,
+          "probability": 0.9942315816879272
+        },
+        {
+          "word": " oh",
+          "start": 272.92,
+          "end": 273.02,
+          "probability": 0.9813745617866516
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "seek": 27302,
+      "start": 273.02,
+      "end": 280.88,
+      "text": " Something deep or undefined Let it move and let it be",
+      "tokens": [
+        50376,
+        6595,
+        2452,
+        420,
+        674,
+        5666,
+        2001,
+        961,
+        309,
+        1286,
+        293,
+        718,
+        309,
+        312,
+        50712
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.15149630332479672,
+      "compression_ratio": 1.352,
+      "no_speech_prob": 0.004987213294953108,
+      "words": [
+        {
+          "word": " Something",
+          "start": 273.02,
+          "end": 273.82,
+          "probability": 0.7359927892684937
+        },
+        {
+          "word": " deep",
+          "start": 273.82,
+          "end": 274.56,
+          "probability": 0.1920030266046524
+        },
+        {
+          "word": " or",
+          "start": 274.56,
+          "end": 274.98,
+          "probability": 0.7849882245063782
+        },
+        {
+          "word": " undefined",
+          "start": 274.98,
+          "end": 276.12,
+          "probability": 0.9904535810152689
+        },
+        {
+          "word": " Let",
+          "start": 276.12,
+          "end": 278.38,
+          "probability": 0.7145146131515503
+        },
+        {
+          "word": " it",
+          "start": 278.38,
+          "end": 278.68,
+          "probability": 0.973105788230896
+        },
+        {
+          "word": " move",
+          "start": 278.68,
+          "end": 279.06,
+          "probability": 0.9887644052505493
+        },
+        {
+          "word": " and",
+          "start": 279.06,
+          "end": 279.34,
+          "probability": 0.8887835144996643
+        },
+        {
+          "word": " let",
+          "start": 279.34,
+          "end": 279.7,
+          "probability": 0.9962193369865417
+        },
+        {
+          "word": " it",
+          "start": 279.7,
+          "end": 280.06,
+          "probability": 0.9970648884773254
+        },
+        {
+          "word": " be",
+          "start": 280.06,
+          "end": 280.88,
+          "probability": 0.9600594639778137
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "seek": 27302,
+      "start": 282.34000000000003,
+      "end": 289.26,
+      "text": " That's the truth inside of me I don't force, I don't fight",
+      "tokens": [
+        50836,
+        663,
+        311,
+        264,
+        3494,
+        1854,
+        295,
+        385,
+        286,
+        500,
+        380,
+        3464,
+        11,
+        286,
+        500,
+        380,
+        2092,
+        51176
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.15149630332479672,
+      "compression_ratio": 1.352,
+      "no_speech_prob": 0.004987213294953108,
+      "words": [
+        {
+          "word": " That's",
+          "start": 282.34000000000003,
+          "end": 283.18,
+          "probability": 0.9737037122249603
+        },
+        {
+          "word": " the",
+          "start": 283.18,
+          "end": 283.46,
+          "probability": 0.9987253546714783
+        },
+        {
+          "word": " truth",
+          "start": 283.46,
+          "end": 283.74,
+          "probability": 0.9945764541625977
+        },
+        {
+          "word": " inside",
+          "start": 283.74,
+          "end": 284.28,
+          "probability": 0.9977298378944397
+        },
+        {
+          "word": " of",
+          "start": 284.28,
+          "end": 284.64,
+          "probability": 0.99184250831604
+        },
+        {
+          "word": " me",
+          "start": 284.64,
+          "end": 285.62,
+          "probability": 0.9989707469940186
+        },
+        {
+          "word": " I",
+          "start": 285.62,
+          "end": 287.46,
+          "probability": 0.9841229319572449
+        },
+        {
+          "word": " don't",
+          "start": 287.46,
+          "end": 287.7,
+          "probability": 0.9972056448459625
+        },
+        {
+          "word": " force,",
+          "start": 287.7,
+          "end": 288.28,
+          "probability": 0.9962510466575623
+        },
+        {
+          "word": " I",
+          "start": 288.28,
+          "end": 288.58,
+          "probability": 0.9911044836044312
+        },
+        {
+          "word": " don't",
+          "start": 288.58,
+          "end": 289.1,
+          "probability": 0.9990597665309906
+        },
+        {
+          "word": " fight",
+          "start": 289.1,
+          "end": 289.52000000000004,
+          "probability": 0.9976980090141296
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "seek": 27302,
+      "start": 291.36,
+      "end": 299.02,
+      "text": " I just flow with what is right There's an infinite in me",
+      "tokens": [
+        51304,
+        286,
+        445,
+        3095,
+        365,
+        437,
+        307,
+        558,
+        821,
+        311,
+        364,
+        13785,
+        294,
+        385,
+        51516
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.15149630332479672,
+      "compression_ratio": 1.352,
+      "no_speech_prob": 0.004987213294953108,
+      "words": [
+        {
+          "word": " I",
+          "start": 291.36,
+          "end": 292.2,
+          "probability": 0.9873036742210388
+        },
+        {
+          "word": " just",
+          "start": 292.2,
+          "end": 292.5,
+          "probability": 0.9952961802482605
+        },
+        {
+          "word": " flow",
+          "start": 292.5,
+          "end": 292.92,
+          "probability": 0.9777787327766418
+        },
+        {
+          "word": " with",
+          "start": 292.92,
+          "end": 293.18,
+          "probability": 0.9958091974258423
+        },
+        {
+          "word": " what",
+          "start": 293.18,
+          "end": 293.54,
+          "probability": 0.9989155530929565
+        },
+        {
+          "word": " is",
+          "start": 293.54,
+          "end": 293.86,
+          "probability": 0.997163712978363
+        },
+        {
+          "word": " right",
+          "start": 293.86,
+          "end": 294.22,
+          "probability": 0.9997084736824036
+        },
+        {
+          "word": " There's",
+          "start": 294.22,
+          "end": 294.84,
+          "probability": 0.9053303003311157
+        },
+        {
+          "word": " an",
+          "start": 294.84,
+          "end": 295.08,
+          "probability": 0.9960525035858154
+        },
+        {
+          "word": " infinite",
+          "start": 295.08,
+          "end": 298.14,
+          "probability": 0.873253345489502
+        },
+        {
+          "word": " in",
+          "start": 298.14,
+          "end": 298.58,
+          "probability": 0.9965022802352905
+        },
+        {
+          "word": " me",
+          "start": 298.58,
+          "end": 299.02,
+          "probability": 0.9972749352455139
+        }
+      ]
+    }
+  ]
+}

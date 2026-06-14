@@ -1,0 +1,22 @@
+.DS_Store
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Large media — assets live locally, not in git
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.m4a
+*.aac
+
+# build intermediates (regenerable)
+songs/*/work/
+
+# machine-local font symlinks — recreate with: bash pipeline/link_fonts.sh
+assets/fonts/
