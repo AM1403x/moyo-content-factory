@@ -1,6 +1,8 @@
 # CLAUDE.md — Moyo Growth Engine
 
 > Operating manual for this project. Claude Code auto-loads this file for any agent working in this repo. Read it (plus `decisions.md` and `brand/guardrails.md`) before acting. Deep facts live in `research/brief.md`; the design rationale + critique in `research/architecture-review.md`. Log every non-obvious decision in `decisions.md`.
+>
+> **Current state (2026-06-15):** the visual layer pivoted from audiogram → **AI-generated video** (Seedance 2 / FLUX via `pipeline/ai_bg.py` → `compose.compose_bgvideo`, with a film/handheld de-AI finish) — see D-021…D-025. First A/B is ready to ship: `natural_v1` (organic) vs `presence_v1` (tasteful human-presence), judged on **saves**. **Start at `README.md`; live action items in `NEXT-STEPS.md`.**
 
 ## What this is
 An agentic, mostly-hands-off **growth engine for the music of Moyo**. It discovers opportunities, manufactures short-form content at volume, queues it for human-approved publishing, builds relationships (draft-only), and learns from results — so the only real bottleneck is making great music, not marketing it.
@@ -133,15 +135,16 @@ Every batch writes a run log + a **"N clips produced, M failed, why"** summary. 
 - Use the multi-agent Workflow for ideation + the subjective quality lenses + analytics; keep technical checks deterministic.
 - **Never publish or send outward-facing content, and never change strategy autonomously** — produce, queue, and propose for a human.
 
-## Roadmap
+## Roadmap / status (2026-06-15)
 - **Phase 0 — scaffold + docs + grounding** ✅
-- **Phase 0.5 — input pack for *Free the Entangle*** ✅ (audio, cover, metadata, draft lyrics + review sheet, meaning)
-- **Phase 1 — clip engine + 2–3 proof Reels** (loudnorm → moments → captions(official lyrics) → audiogram/KenBurns composite); lock templates + the SQLite schema
-- **Phase 2 — batch ~10–15 candidates** through the bounded Quality gate → queue + human review surface
-- **Phase 3 — analytics loop live** (feature.fm smart link + `utm_content` scheme + weekly loop)
-- **Phase 4 — scheduler integration** (Metricool/Later) for original-audio auto-publish
-- **Phase 5 — scale platforms + draft-only community/collab/curator**
+- **Phase 0.5 — input pack for *Free the Entangle*** ✅
+- **Phase 1 — clip engine + proof clips** ✅ — then **pivoted the visual layer audiogram → AI-generated video** (D-021…D-025): `ai_bg.py` (fal Seedance 2 / FLUX) → `compose.compose_bgvideo` (footage + karaoke captions + film finish + CTA). Audiogram path (`build.py`) is the fallback. Lanes: abstract, organic/natural, tasteful human-presence.
+- **NOW — ship + measure the A/B:** `natural_v1` (organic) vs `presence_v1` (human-presence), judged on **saves**. Blocked on a feature.fm smart link + the human posting — see `NEXT-STEPS.md`.
+- **Phase 3 — analytics loop:** feature.fm smart link + `utm_content` + the weekly saves / intent-per-reach loop (D-018).
+- **Phase 2 (parallel, when needed) — system hardening:** bounded Quality gate (D-011) + SQLite state + human review surface (D-015).
+- **Phase 4 — scheduler** (Metricool/Later). **Phase 5 — more platforms + next tracks + draft-only community/collab/curator.**
 
 ## Key links
 - Single: https://open.spotify.com/track/2brz2epYULMAi7WNJA0llp · YouTube audio: `Xi6uJuMZN-w`
-- Research: `research/brief.md` · Review: `research/architecture-review.md`
+- **Start here:** `README.md` · **Action items:** `NEXT-STEPS.md`
+- Research: `research/brief.md` · `research/video-gen-brief.md` (AI-video pivot) · `research/ugc-hyperreal-brief.md` (AI-woman honest read) · `research/architecture-review.md`
