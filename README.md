@@ -39,6 +39,8 @@ Engine works end-to-end. For *Free the Entangle* (in `songs/free-the-entangle/cl
 | `align_lyrics.py` | map corrected lyrics onto Whisper timings (accurate captions) |
 | `moments.py` | energy + silencedetect → strongest song windows |
 | `ai_bg.py` | **fal.ai generation** (Seedance 2 / FLUX) — `abstract` / `natural` / persona footage → `bg.mp4` |
+| `stem.py` | isolate the lead **vocal stem** (fal Demucs) — the lip-sync driver, not the full mix (D-026) |
+| `ai_singer.py` | **fal.ai singing character** (D-026) — OmniHuman 1.5 (± sync.so lipsync-2-pro) driven by the vocal stem → `singer.mp4` |
 | `captions.py` | animated word-timed karaoke ASS, safe-zone aware |
 | `compose.py` | composite footage (or audiogram) + burn captions + film/handheld finish + CTA → 1080×1920 H.264 (`compose_bgvideo` = the AI-footage seam) |
 | `build.py` | batch driver (audiogram path) |
@@ -47,7 +49,7 @@ Engine works end-to-end. For *Free the Entangle* (in `songs/free-the-entangle/cl
 **Run:** `export PATH="$HOME/.local/bin:$HOME/.deno/bin:$PATH"` → `bash pipeline/link_fonts.sh` once → put `FAL_KEY=...` in `.env` → see `pipeline/README.md`.
 
 ## Tech / environment (macOS, no Homebrew)
-ffmpeg 7.1 (imageio arm64), Python OpenAI-Whisper (large-v3), yt-dlp + deno, **fal.ai** (`FAL_KEY` in gitignored `.env`) for video gen (Seedance 2 wired; Veo 3.1 / sync.so available). No `ffprobe` and no `whisper` CLI in this env — both handled in code.
+ffmpeg 7.1 (imageio arm64), Python OpenAI-Whisper (large-v3), yt-dlp + deno, **fal.ai** (`FAL_KEY` in gitignored `.env`) for video gen (Seedance 2 + OmniHuman 1.5 singing wired; Veo 3.1 / sync.so lipsync-2-pro / Demucs available). No `ffprobe` and no `whisper` CLI in this env — both handled in code.
 
 ## Repo structure
 ```
@@ -55,7 +57,7 @@ moyo/
   CLAUDE.md  decisions.md  NEXT-STEPS.md  README.md  .gitignore
   brand/guardrails.md          # voice + hard rules (no political content, respect the sacred)
   agents/roster.md             # multi-agent roster
-  research/                    # brief.md · video-gen-brief.md · ugc-hyperreal-brief.md · architecture-review.md
+  research/                    # brief.md · video-gen-brief.md · ugc-hyperreal-brief.md · singing-lipsync-brief.md · architecture-review.md
   pipeline/                    # the engine (see table) + README
   songs/free-the-entangle/
     input/                     # audio, cover, keyart, persona, lyrics (raw + corrected + aligned)
