@@ -19,6 +19,7 @@ As of 2026-06-15. The engine + first assets are done; what's missing is the **lo
 10. **Scale the winner** with the held ~$9 (more beats/variants of whichever lane converts).
 11. **Phase-2 system (when you want it)** — bounded Quality gate (D-011), SQLite state + the human review surface (D-015): the "comprehensive MVP" infra around the engine.
 12. **Expand** — TikTok / YouTube Shorts, then point the engine at the **next track** (it generalizes).
+13. **Singing-character challenger (D-026, on your go)** — `stem.py` + `ai_singer.py` are wired (Demucs vocal → OmniHuman 1.5 ± sync.so lipsync-2-pro → existing `compose_bgvideo`). To run it I need: a fal.ai `FAL_KEY` in `.env`, and a **frontal, eyes-open** singing still derived from `persona_a.png` (current one is eyes-closed profile → breaks sync). Then I cut **2–3 sincere, non-glamour soloist clips** of the "Free the Entangle" hook and we A/B them on **saves** vs the natural/abstract control. **Choir is deferred** to composited soloists *only if* the soloist wins. Rationale + tool stack + brand call: `research/singing-lipsync-brief.md`.
 
 ## Gates / decisions pending
 - **Winner** = data decides (needs #1–#3 live first).
